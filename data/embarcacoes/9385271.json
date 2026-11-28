@@ -1,29 +1,36 @@
 {
   "imo": "9385271",
   "navio": "HOS TAURUS (REB)",
-  "gerado_em": "2026-11-28T13:17:20.179Z",
+  "gerado_em": "2026-11-28T21:01:17.484Z",
   "estado_atual": {
-    "porto": "Niterói",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F06 - LARGO OESTE",
+    "porto": "Rio de Janeiro",
+    "em_fundeio": false,
+    "local": "TPSS - SUBSEA",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-11-28T03:30:00.000Z"
+    "ultima_movimentacao": "2026-11-28T15:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 18,
-    "manobras_365d": 24,
+    "manobras_30d": 3,
+    "manobras_180d": 19,
+    "manobras_365d": 25,
     "entradas_30d": 0,
     "saidas_30d": 0,
-    "mudancas_30d": 2,
+    "mudancas_30d": 3,
     "entradas_365d": 9,
     "saidas_365d": 8,
     "ultima_entrada": "2026-10-23T08:45:00.000Z",
     "ultima_saida": "2026-09-04T15:05:00.000Z",
     "tempo_medio_estadia_horas": 64.3,
-    "tempo_medio_fundeio_horas": 83.4
+    "tempo_medio_fundeio_horas": 74.4
   },
   "historico_recente": [
+    {
+      "data": "2026-11-28T15:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "TPSS - SUBSEA"
+    },
     {
       "data": "2026-11-28T03:30:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE"
-    },
-    {
-      "data": "2026-08-29T21:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "-"
     }
   ]
 }

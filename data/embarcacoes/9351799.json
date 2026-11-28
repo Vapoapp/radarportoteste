@@ -1,29 +1,36 @@
 {
   "imo": "9351799",
   "navio": "LOG-IN PANTANAL (REB)",
-  "gerado_em": "2026-11-28T13:17:20.179Z",
+  "gerado_em": "2026-11-28T21:01:17.484Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2C21 - TECON 3 - MRIO",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-11-28T13:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-11-28T21:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 12,
-    "manobras_180d": 47,
-    "manobras_365d": 69,
+    "manobras_30d": 13,
+    "manobras_180d": 48,
+    "manobras_365d": 70,
     "entradas_30d": 5,
-    "saidas_30d": 4,
+    "saidas_30d": 5,
     "mudancas_30d": 3,
     "entradas_365d": 28,
-    "saidas_365d": 27,
+    "saidas_365d": 28,
     "ultima_entrada": "2026-11-27T21:30:00.000Z",
-    "ultima_saida": "2026-11-21T12:00:00.000Z",
-    "tempo_medio_estadia_horas": 26.1,
+    "ultima_saida": "2026-11-28T21:00:00.000Z",
+    "tempo_medio_estadia_horas": 26,
     "tempo_medio_fundeio_horas": null
   },
   "historico_recente": [
+    {
+      "data": "2026-11-28T21:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2C21 - TECON 3 - MRIO",
+      "para": "-"
+    },
     {
       "data": "2026-11-28T13:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2C11 - TECON - ICTSI 1"
-    },
-    {
-      "data": "2026-10-31T20:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2C21 - TECON 3 - MRIO",
-      "para": "-"
     }
   ]
 }

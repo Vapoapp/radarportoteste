@@ -1,29 +1,36 @@
 {
   "imo": "9792864",
   "navio": "PIS RINJANI",
-  "gerado_em": "2026-11-28T13:17:20.179Z",
+  "gerado_em": "2026-11-28T21:01:17.484Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - WPT 82 - 2F08",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-20T15:30:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-11-28T16:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 1,
-    "manobras_180d": 1,
-    "manobras_365d": 1,
+    "manobras_30d": 2,
+    "manobras_180d": 2,
+    "manobras_365d": 2,
     "entradas_30d": 1,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 0,
     "entradas_365d": 1,
-    "saidas_365d": 0,
+    "saidas_365d": 1,
     "ultima_entrada": "2026-11-20T15:30:00.000Z",
-    "ultima_saida": null,
-    "tempo_medio_estadia_horas": null,
-    "tempo_medio_fundeio_horas": null
+    "ultima_saida": "2026-11-28T16:00:00.000Z",
+    "tempo_medio_estadia_horas": 192.5,
+    "tempo_medio_fundeio_horas": 192.5
   },
   "historico_recente": [
+    {
+      "data": "2026-11-28T16:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "TPP2 - PETROBRAS PP2",
+      "para": "-"
+    },
     {
       "data": "2026-11-20T15:30:00.000Z",
       "tipo": "ENTRADA",
