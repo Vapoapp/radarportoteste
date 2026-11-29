@@ -1,29 +1,36 @@
 {
   "imo": "9530187",
   "navio": "SANTOS SCOUT",
-  "gerado_em": "2026-11-28T21:01:17.484Z",
+  "gerado_em": "2026-11-29T01:57:11.041Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "TPBL - BRICLOG",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-27T09:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-11-29T00:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 7,
-    "manobras_180d": 35,
-    "manobras_365d": 51,
+    "manobras_30d": 8,
+    "manobras_180d": 36,
+    "manobras_365d": 52,
     "entradas_30d": 3,
-    "saidas_30d": 2,
+    "saidas_30d": 3,
     "mudancas_30d": 2,
     "entradas_365d": 22,
-    "saidas_365d": 19,
+    "saidas_365d": 20,
     "ultima_entrada": "2026-11-27T09:00:00.000Z",
-    "ultima_saida": "2026-11-19T09:30:00.000Z",
-    "tempo_medio_estadia_horas": 63.8,
+    "ultima_saida": "2026-11-29T00:30:00.000Z",
+    "tempo_medio_estadia_horas": 62.6,
     "tempo_medio_fundeio_horas": 85.4
   },
   "historico_recente": [
+    {
+      "data": "2026-11-29T00:30:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "TPBL - BRICLOG",
+      "para": "-"
+    },
     {
       "data": "2026-11-27T09:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "TPBL - BRICLOG",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-16T11:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "TPBL - BRICLOG"
     }
   ]
 }

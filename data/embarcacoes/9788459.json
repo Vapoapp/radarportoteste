@@ -1,21 +1,21 @@
 {
   "imo": "9788459",
   "navio": "MR ALDO",
-  "gerado_em": "2026-11-28T21:01:17.484Z",
+  "gerado_em": "2026-11-29T01:57:11.041Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "ESEN - ESTALEIRO ENAVE / RENAVE",
+    "local": "2PAL - Terminal Petrobras AL",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-11-28T14:15:00.000Z"
+    "ultima_movimentacao": "2026-11-28T23:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 20,
-    "manobras_180d": 97,
-    "manobras_365d": 127,
+    "manobras_30d": 21,
+    "manobras_180d": 98,
+    "manobras_365d": 128,
     "entradas_30d": 5,
     "saidas_30d": 4,
-    "mudancas_30d": 11,
+    "mudancas_30d": 12,
     "entradas_365d": 29,
     "saidas_365d": 29,
     "ultima_entrada": "2026-11-28T14:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 28
   },
   "historico_recente": [
+    {
+      "data": "2026-11-28T23:30:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "ESEN - ESTALEIRO ENAVE / RENAVE",
+      "para": "2PAL - Terminal Petrobras AL"
+    },
     {
       "data": "2026-11-28T14:15:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2P19 - Terminal Petrobrás SC",
       "para": "-"
-    },
-    {
-      "data": "2026-11-11T01:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2TS1 - Terminal Siderúrgico parte 1"
     }
   ]
 }
