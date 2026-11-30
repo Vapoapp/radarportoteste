@@ -1,21 +1,21 @@
 {
   "imo": "9664299",
   "navio": "BRAM BRASILIA",
-  "gerado_em": "2026-11-30T08:58:15.606Z",
+  "gerado_em": "2026-11-30T22:09:23.509Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": true,
     "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-28T07:00:00.000Z"
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-11-30T17:45:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 17,
-    "manobras_180d": 77,
-    "manobras_365d": 112,
+    "manobras_30d": 18,
+    "manobras_180d": 78,
+    "manobras_365d": 113,
     "entradas_30d": 4,
     "saidas_30d": 3,
-    "mudancas_30d": 10,
+    "mudancas_30d": 11,
     "entradas_365d": 25,
     "saidas_365d": 23,
     "ultima_entrada": "2026-11-28T07:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 21.3
   },
   "historico_recente": [
+    {
+      "data": "2026-11-30T17:45:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-11-28T07:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "NIT - ATRACADO NITERÓI",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-09T14:40:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "NIT - ATRACADO NITERÓI"
     }
   ]
 }
