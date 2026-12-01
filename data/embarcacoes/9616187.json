@@ -1,29 +1,36 @@
 {
   "imo": "9616187",
   "navio": "SCOTSMAN TIDE (REB)",
-  "gerado_em": "2026-11-30T22:09:23.509Z",
+  "gerado_em": "2026-12-01T10:49:30.401Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "-",
-    "ultimo_tipo_evento": "SAÍDA",
-    "ultima_movimentacao": "2026-05-15T18:00:00.000Z"
+    "local": "2TS1 - Terminal Siderúrgico parte 1",
+    "ultimo_tipo_evento": "ENTRADA",
+    "ultima_movimentacao": "2026-12-01T10:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 0,
-    "manobras_180d": 0,
-    "manobras_365d": 20,
-    "entradas_30d": 0,
+    "manobras_30d": 1,
+    "manobras_180d": 1,
+    "manobras_365d": 21,
+    "entradas_30d": 1,
     "saidas_30d": 0,
     "mudancas_30d": 0,
-    "entradas_365d": 7,
+    "entradas_365d": 8,
     "saidas_365d": 7,
-    "ultima_entrada": "2026-05-07T18:00:00.000Z",
+    "ultima_entrada": "2026-12-01T10:00:00.000Z",
     "ultima_saida": "2026-05-15T18:00:00.000Z",
     "tempo_medio_estadia_horas": 100.5,
     "tempo_medio_fundeio_horas": 54.7
   },
   "historico_recente": [
+    {
+      "data": "2026-12-01T10:00:00.000Z",
+      "tipo": "ENTRADA",
+      "porto": "Rio de Janeiro",
+      "de": "-",
+      "para": "2TS1 - Terminal Siderúrgico parte 1"
+    },
     {
       "data": "2026-05-15T18:00:00.000Z",
       "tipo": "SAÍDA",
@@ -82,13 +89,6 @@
     },
     {
       "data": "2026-05-03T11:00:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-05-02T23:00:00.000Z",
       "tipo": "ENTRADA",
       "porto": "Rio de Janeiro",
       "de": "-",

@@ -1,29 +1,36 @@
 {
   "imo": "9357169",
   "navio": "ASSO VENTISETTE",
-  "gerado_em": "2026-11-30T22:09:23.509Z",
+  "gerado_em": "2026-12-01T10:49:30.401Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": false,
-    "local": "-",
-    "ultimo_tipo_evento": "SAÍDA",
-    "ultima_movimentacao": "2026-11-26T20:00:00.000Z"
+    "em_fundeio": true,
+    "local": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "ENTRADA",
+    "ultima_movimentacao": "2026-12-01T09:30:00.000Z"
   },
   "metricas": {
     "manobras_30d": 18,
-    "manobras_180d": 90,
-    "manobras_365d": 108,
-    "entradas_30d": 2,
-    "saidas_30d": 3,
+    "manobras_180d": 89,
+    "manobras_365d": 109,
+    "entradas_30d": 3,
+    "saidas_30d": 2,
     "mudancas_30d": 13,
-    "entradas_365d": 21,
+    "entradas_365d": 22,
     "saidas_365d": 22,
-    "ultima_entrada": "2026-11-13T07:00:00.000Z",
+    "ultima_entrada": "2026-12-01T09:30:00.000Z",
     "ultima_saida": "2026-11-26T20:00:00.000Z",
     "tempo_medio_estadia_horas": 123.7,
     "tempo_medio_fundeio_horas": 45.4
   },
   "historico_recente": [
+    {
+      "data": "2026-12-01T09:30:00.000Z",
+      "tipo": "ENTRADA",
+      "porto": "Rio de Janeiro",
+      "de": "-",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-11-26T20:00:00.000Z",
       "tipo": "SAÍDA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "TPBR - BRASCO",
       "para": "2PAL - Terminal Petrobras AL"
-    },
-    {
-      "data": "2026-11-14T09:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "TPBR - BRASCO",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }
