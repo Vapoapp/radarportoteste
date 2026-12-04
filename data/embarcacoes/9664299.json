@@ -1,29 +1,36 @@
 {
   "imo": "9664299",
   "navio": "BRAM BRASILIA",
-  "gerado_em": "2026-12-04T15:56:19.925Z",
+  "gerado_em": "2026-12-04T22:58:59.311Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
+    "em_fundeio": false,
+    "local": "2P15 - Terminal Petrobrás (Armazém 15)",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-11-30T17:45:00.000Z"
+    "ultima_movimentacao": "2026-12-04T19:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 18,
-    "manobras_180d": 75,
-    "manobras_365d": 113,
+    "manobras_30d": 19,
+    "manobras_180d": 76,
+    "manobras_365d": 114,
     "entradas_30d": 4,
     "saidas_30d": 3,
-    "mudancas_30d": 11,
+    "mudancas_30d": 12,
     "entradas_365d": 25,
     "saidas_365d": 23,
     "ultima_entrada": "2026-11-28T07:00:00.000Z",
     "ultima_saida": "2026-11-25T17:40:00.000Z",
     "tempo_medio_estadia_horas": 62.2,
-    "tempo_medio_fundeio_horas": 21.3
+    "tempo_medio_fundeio_horas": 25
   },
   "historico_recente": [
+    {
+      "data": "2026-12-04T19:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2P15 - Terminal Petrobrás (Armazém 15)"
+    },
     {
       "data": "2026-11-30T17:45:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2P15 - Terminal Petrobrás (Armazém 15)",
       "para": "-"
-    },
-    {
-      "data": "2026-11-11T07:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }

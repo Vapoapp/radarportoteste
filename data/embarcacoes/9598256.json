@@ -1,29 +1,36 @@
 {
   "imo": "9598256",
   "navio": "EAGLE PARAIBA",
-  "gerado_em": "2026-12-04T15:56:19.925Z",
+  "gerado_em": "2026-12-04T22:58:59.311Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "TPP1 - PETROBRAS PP1",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-29T08:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-04T20:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 4,
-    "manobras_180d": 15,
-    "manobras_365d": 21,
+    "manobras_30d": 5,
+    "manobras_180d": 16,
+    "manobras_365d": 22,
     "entradas_30d": 2,
-    "saidas_30d": 2,
+    "saidas_30d": 3,
     "mudancas_30d": 0,
     "entradas_365d": 11,
-    "saidas_365d": 10,
+    "saidas_365d": 11,
     "ultima_entrada": "2026-11-29T08:00:00.000Z",
-    "ultima_saida": "2026-11-14T03:00:00.000Z",
-    "tempo_medio_estadia_horas": 46.2,
+    "ultima_saida": "2026-12-04T20:00:00.000Z",
+    "tempo_medio_estadia_horas": 54,
     "tempo_medio_fundeio_horas": null
   },
   "historico_recente": [
+    {
+      "data": "2026-12-04T20:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "TPP1 - PETROBRAS PP1",
+      "para": "-"
+    },
     {
       "data": "2026-11-29T08:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "TPP1 - PETROBRAS PP1"
-    },
-    {
-      "data": "2026-10-06T15:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "TPP1 - PETROBRAS PP1",
-      "para": "-"
     }
   ]
 }
