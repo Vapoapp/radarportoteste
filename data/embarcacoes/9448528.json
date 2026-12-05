@@ -1,29 +1,36 @@
 {
   "imo": "9448528",
   "navio": "CBO SUPPORTER (REB)",
-  "gerado_em": "2026-12-05T04:09:46.768Z",
+  "gerado_em": "2026-12-05T13:16:46.476Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-11-30T14:30:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-05T08:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 6,
-    "manobras_180d": 11,
-    "manobras_365d": 15,
+    "manobras_30d": 7,
+    "manobras_180d": 12,
+    "manobras_365d": 16,
     "entradas_30d": 1,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 4,
     "entradas_365d": 5,
-    "saidas_365d": 4,
+    "saidas_365d": 5,
     "ultima_entrada": "2026-11-17T23:00:00.000Z",
-    "ultima_saida": "2026-11-10T06:00:00.000Z",
-    "tempo_medio_estadia_horas": 103.4,
-    "tempo_medio_fundeio_horas": 98.4
+    "ultima_saida": "2026-12-05T08:00:00.000Z",
+    "tempo_medio_estadia_horas": 166.2,
+    "tempo_medio_fundeio_horas": 100.9
   },
   "historico_recente": [
+    {
+      "data": "2026-12-05T08:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
     {
       "data": "2026-11-30T14:30:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2TS1 - Terminal Siderúrgico parte 1",
       "para": "-"
-    },
-    {
-      "data": "2026-10-17T19:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2TS1 - Terminal Siderúrgico parte 1"
     }
   ]
 }
