@@ -1,29 +1,36 @@
 {
   "imo": "9506394",
   "navio": "LOG-IN DISCOVERY (REB S/L)",
-  "gerado_em": "2026-12-06T18:52:59.446Z",
+  "gerado_em": "2026-12-07T00:46:33.123Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2C21 - TECON 3 - MRIO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-05T13:30:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-06T21:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 7,
-    "manobras_180d": 37,
-    "manobras_365d": 47,
+    "manobras_30d": 8,
+    "manobras_180d": 38,
+    "manobras_365d": 48,
     "entradas_30d": 4,
-    "saidas_30d": 3,
+    "saidas_30d": 4,
     "mudancas_30d": 0,
     "entradas_365d": 24,
-    "saidas_365d": 23,
+    "saidas_365d": 24,
     "ultima_entrada": "2026-12-05T13:30:00.000Z",
-    "ultima_saida": "2026-11-30T10:00:00.000Z",
-    "tempo_medio_estadia_horas": 44.8,
+    "ultima_saida": "2026-12-06T21:30:00.000Z",
+    "tempo_medio_estadia_horas": 44.3,
     "tempo_medio_fundeio_horas": null
   },
   "historico_recente": [
+    {
+      "data": "2026-12-06T21:30:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2C21 - TECON 3 - MRIO",
+      "para": "-"
+    },
     {
       "data": "2026-12-05T13:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2C22 - TECON 2 - MRIO"
-    },
-    {
-      "data": "2026-10-19T15:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2C22 - TECON 2 - MRIO",
-      "para": "-"
     }
   ]
 }

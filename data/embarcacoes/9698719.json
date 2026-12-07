@@ -1,29 +1,36 @@
 {
   "imo": "9698719",
   "navio": "BRAM BREEZE",
-  "gerado_em": "2026-12-06T18:52:59.446Z",
+  "gerado_em": "2026-12-07T00:46:33.123Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2P19 - Terminal Petrobrás SC",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-05T14:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-07T00:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 21,
-    "manobras_180d": 98,
-    "manobras_365d": 138,
+    "manobras_30d": 22,
+    "manobras_180d": 99,
+    "manobras_365d": 139,
     "entradas_30d": 4,
-    "saidas_30d": 3,
+    "saidas_30d": 4,
     "mudancas_30d": 14,
     "entradas_365d": 31,
-    "saidas_365d": 30,
+    "saidas_365d": 31,
     "ultima_entrada": "2026-12-05T13:00:00.000Z",
-    "ultima_saida": "2026-11-28T18:00:00.000Z",
-    "tempo_medio_estadia_horas": 78.6,
+    "ultima_saida": "2026-12-07T00:00:00.000Z",
+    "tempo_medio_estadia_horas": 76.7,
     "tempo_medio_fundeio_horas": 26.5
   },
   "historico_recente": [
+    {
+      "data": "2026-12-07T00:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "-"
+    },
     {
       "data": "2026-12-05T14:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "-"
-    },
-    {
-      "data": "2026-11-23T04:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "2P15 - Terminal Petrobrás (Armazém 15)",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }
