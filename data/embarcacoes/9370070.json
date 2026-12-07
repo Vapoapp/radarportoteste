@@ -1,21 +1,21 @@
 {
   "imo": "9370070",
   "navio": "SIDDIS SAILOR (REB)",
-  "gerado_em": "2026-12-07T09:02:21.835Z",
+  "gerado_em": "2026-12-07T22:43:52.411Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "TPBR - BRASCO",
+    "local": "2TS1 - Terminal Siderúrgico parte 1",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-11-25T03:00:00.000Z"
+    "ultima_movimentacao": "2026-12-07T17:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 4,
-    "manobras_180d": 54,
-    "manobras_365d": 75,
+    "manobras_30d": 5,
+    "manobras_180d": 55,
+    "manobras_365d": 76,
     "entradas_30d": 1,
     "saidas_30d": 1,
-    "mudancas_30d": 2,
+    "mudancas_30d": 3,
     "entradas_365d": 29,
     "saidas_365d": 28,
     "ultima_entrada": "2026-11-17T11:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 29.2
   },
   "historico_recente": [
+    {
+      "data": "2026-12-07T17:30:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2TS1 - Terminal Siderúrgico parte 1"
+    },
     {
       "data": "2026-11-25T03:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "TPBR - BRASCO",
       "para": "-"
-    },
-    {
-      "data": "2026-10-18T05:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "ESEN - ESTALEIRO ENAVE / RENAVE",
-      "para": "TPBR - BRASCO"
     }
   ]
 }

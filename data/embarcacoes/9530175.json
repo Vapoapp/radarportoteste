@@ -1,29 +1,36 @@
 {
   "imo": "9530175",
   "navio": "SANTOS SUPPORTER",
-  "gerado_em": "2026-12-07T09:02:21.835Z",
+  "gerado_em": "2026-12-07T22:43:52.411Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2P19 - Terminal Petrobrás SC",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-07T05:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-07T17:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 16,
-    "manobras_180d": 21,
-    "manobras_365d": 29,
+    "manobras_30d": 17,
+    "manobras_180d": 22,
+    "manobras_365d": 30,
     "entradas_30d": 4,
-    "saidas_30d": 3,
+    "saidas_30d": 4,
     "mudancas_30d": 9,
     "entradas_365d": 8,
-    "saidas_365d": 7,
+    "saidas_365d": 8,
     "ultima_entrada": "2026-12-01T09:00:00.000Z",
-    "ultima_saida": "2026-11-28T22:45:00.000Z",
-    "tempo_medio_estadia_horas": 49.6,
+    "ultima_saida": "2026-12-07T17:00:00.000Z",
+    "tempo_medio_estadia_horas": 64.2,
     "tempo_medio_fundeio_horas": 35.2
   },
   "historico_recente": [
+    {
+      "data": "2026-12-07T17:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2PAL - Terminal Petrobras AL",
+      "para": "-"
+    },
     {
       "data": "2026-12-07T05:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-17T21:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2P19 - Terminal Petrobrás SC",
-      "para": "-"
     }
   ]
 }
