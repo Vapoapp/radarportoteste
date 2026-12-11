@@ -1,29 +1,36 @@
 {
   "imo": "9484845",
   "navio": "STRIL EXPLORER (REB)",
-  "gerado_em": "2026-12-10T07:35:40.311Z",
+  "gerado_em": "2026-12-11T00:36:23.272Z",
   "estado_atual": {
     "porto": "Niterói",
     "em_fundeio": false,
-    "local": "ESMC - MacLaren Ponta da Areia",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-08T09:30:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-10T23:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 3,
-    "manobras_180d": 18,
-    "manobras_365d": 25,
+    "manobras_30d": 4,
+    "manobras_180d": 19,
+    "manobras_365d": 26,
     "entradas_30d": 2,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 0,
     "entradas_365d": 13,
-    "saidas_365d": 11,
+    "saidas_365d": 12,
     "ultima_entrada": "2026-12-08T09:30:00.000Z",
-    "ultima_saida": "2026-11-25T21:00:00.000Z",
-    "tempo_medio_estadia_horas": 45,
+    "ultima_saida": "2026-12-10T23:00:00.000Z",
+    "tempo_medio_estadia_horas": 46.4,
     "tempo_medio_fundeio_horas": 30
   },
   "historico_recente": [
+    {
+      "data": "2026-12-10T23:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Niterói",
+      "de": "ESMC - MacLaren Ponta da Areia",
+      "para": "-"
+    },
     {
       "data": "2026-12-08T09:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "TPIM - MOCANGUE"
-    },
-    {
-      "data": "2026-08-19T05:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2N08 - Pátio 9",
-      "para": "-"
     }
   ]
 }

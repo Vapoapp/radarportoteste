@@ -1,29 +1,36 @@
 {
   "imo": "9389576",
   "navio": "SKANDI SALVADOR",
-  "gerado_em": "2026-12-10T07:35:40.311Z",
+  "gerado_em": "2026-12-11T00:36:23.272Z",
   "estado_atual": {
     "porto": "Niterói",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-09T09:00:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-10T14:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 11,
-    "manobras_180d": 39,
-    "manobras_365d": 39,
+    "manobras_30d": 12,
+    "manobras_180d": 40,
+    "manobras_365d": 40,
     "entradas_30d": 5,
-    "saidas_30d": 4,
+    "saidas_30d": 5,
     "mudancas_30d": 2,
     "entradas_365d": 16,
-    "saidas_365d": 15,
+    "saidas_365d": 16,
     "ultima_entrada": "2026-12-09T09:00:00.000Z",
-    "ultima_saida": "2026-12-05T19:00:00.000Z",
-    "tempo_medio_estadia_horas": 26.8,
-    "tempo_medio_fundeio_horas": 11.5
+    "ultima_saida": "2026-12-10T14:00:00.000Z",
+    "tempo_medio_estadia_horas": 26.9,
+    "tempo_medio_fundeio_horas": 15
   },
   "historico_recente": [
+    {
+      "data": "2026-12-10T14:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Niterói",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
     {
       "data": "2026-12-09T09:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2TS2 - Terminal Siderúrgico parte 2 a 6"
-    },
-    {
-      "data": "2026-11-11T15:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Niterói",
-      "de": "ESBA - ESTALEIRO BASE A. CASTRO E SILVA",
-      "para": "-"
     }
   ]
 }

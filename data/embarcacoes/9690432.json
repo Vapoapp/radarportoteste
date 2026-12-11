@@ -1,21 +1,21 @@
 {
   "imo": "9690432",
   "navio": "BRAM BUCCANEER",
-  "gerado_em": "2026-12-10T07:35:40.311Z",
+  "gerado_em": "2026-12-11T00:36:23.272Z",
   "estado_atual": {
-    "porto": "Niterói",
+    "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "4103 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-10T05:00:00.000Z"
+    "local": "2P19 - Terminal Petrobrás SC",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-10T16:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 21,
-    "manobras_180d": 35,
-    "manobras_365d": 35,
+    "manobras_30d": 22,
+    "manobras_180d": 36,
+    "manobras_365d": 36,
     "entradas_30d": 3,
     "saidas_30d": 3,
-    "mudancas_30d": 15,
+    "mudancas_30d": 16,
     "entradas_365d": 8,
     "saidas_365d": 7,
     "ultima_entrada": "2026-12-10T05:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 33.9
   },
   "historico_recente": [
+    {
+      "data": "2026-12-10T16:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2P19 - Terminal Petrobrás SC"
+    },
     {
       "data": "2026-12-10T05:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2P19 - Terminal Petrobrás SC"
-    },
-    {
-      "data": "2026-11-20T23:30:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }
