@@ -1,29 +1,36 @@
 {
   "imo": "9565651",
   "navio": "CBO ALESSANDRA",
-  "gerado_em": "2026-12-11T00:36:23.272Z",
+  "gerado_em": "2026-12-11T15:43:52.310Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-23T22:20:00.000Z"
+    "em_fundeio": false,
+    "local": "2P19 - Terminal Petrobrás SC",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-11T11:20:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 26,
-    "manobras_365d": 26,
+    "manobras_30d": 3,
+    "manobras_180d": 27,
+    "manobras_365d": 27,
     "entradas_30d": 1,
     "saidas_30d": 1,
-    "mudancas_30d": 0,
+    "mudancas_30d": 1,
     "entradas_365d": 8,
     "saidas_365d": 9,
     "ultima_entrada": "2026-11-23T22:20:00.000Z",
     "ultima_saida": "2026-11-23T12:00:00.000Z",
     "tempo_medio_estadia_horas": 248.9,
-    "tempo_medio_fundeio_horas": 196.5
+    "tempo_medio_fundeio_horas": 221.4
   },
   "historico_recente": [
+    {
+      "data": "2026-12-11T11:20:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2P19 - Terminal Petrobrás SC"
+    },
     {
       "data": "2026-11-23T22:20:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2TS1 - Terminal Siderúrgico parte 1"
-    },
-    {
-      "data": "2026-10-05T10:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }
