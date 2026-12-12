@@ -1,29 +1,36 @@
 {
   "imo": "9686144",
   "navio": "HOS REMINGTON",
-  "gerado_em": "2026-12-12T07:52:15.342Z",
+  "gerado_em": "2026-12-12T23:26:49.929Z",
   "estado_atual": {
     "porto": "Niterói",
     "em_fundeio": false,
-    "local": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-10T10:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-12T18:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 12,
-    "manobras_180d": 67,
-    "manobras_365d": 75,
+    "manobras_30d": 13,
+    "manobras_180d": 68,
+    "manobras_365d": 76,
     "entradas_30d": 4,
-    "saidas_30d": 3,
+    "saidas_30d": 4,
     "mudancas_30d": 5,
     "entradas_365d": 25,
-    "saidas_365d": 24,
+    "saidas_365d": 25,
     "ultima_entrada": "2026-12-10T10:00:00.000Z",
-    "ultima_saida": "2026-12-07T15:00:00.000Z",
-    "tempo_medio_estadia_horas": 69.1,
+    "ultima_saida": "2026-12-12T18:30:00.000Z",
+    "tempo_medio_estadia_horas": 68.4,
     "tempo_medio_fundeio_horas": 61.4
   },
   "historico_recente": [
+    {
+      "data": "2026-12-12T18:30:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Niterói",
+      "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+      "para": "-"
+    },
     {
       "data": "2026-12-10T10:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
       "para": "-"
-    },
-    {
-      "data": "2026-11-18T09:30:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Niterói",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "4103 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A."
     }
   ]
 }

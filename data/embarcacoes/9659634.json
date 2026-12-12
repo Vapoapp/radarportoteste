@@ -1,29 +1,36 @@
 {
   "imo": "9659634",
   "navio": "BARU TESORO",
-  "gerado_em": "2026-12-12T07:52:15.342Z",
+  "gerado_em": "2026-12-12T23:26:49.929Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-11T12:30:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-12T20:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 15,
-    "manobras_180d": 51,
-    "manobras_365d": 72,
+    "manobras_30d": 16,
+    "manobras_180d": 52,
+    "manobras_365d": 73,
     "entradas_30d": 5,
-    "saidas_30d": 5,
+    "saidas_30d": 6,
     "mudancas_30d": 5,
     "entradas_365d": 24,
-    "saidas_365d": 23,
+    "saidas_365d": 24,
     "ultima_entrada": "2026-12-11T06:00:00.000Z",
-    "ultima_saida": "2026-12-07T03:30:00.000Z",
-    "tempo_medio_estadia_horas": 94.8,
+    "ultima_saida": "2026-12-12T20:30:00.000Z",
+    "tempo_medio_estadia_horas": 92.4,
     "tempo_medio_fundeio_horas": 68.6
   },
   "historico_recente": [
+    {
+      "data": "2026-12-12T20:30:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "-"
+    },
     {
       "data": "2026-12-11T12:30:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE"
-    },
-    {
-      "data": "2026-11-26T19:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2TS1 - Terminal Siderúrgico parte 1",
-      "para": "-"
     }
   ]
 }
