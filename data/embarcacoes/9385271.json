@@ -1,21 +1,21 @@
 {
   "imo": "9385271",
   "navio": "HOS TAURUS (REB)",
-  "gerado_em": "2026-12-16T06:13:09.560Z",
+  "gerado_em": "2026-12-16T17:15:57.904Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
+    "em_fundeio": true,
+    "local": "Fundeio - 2F06 - LARGO OESTE",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-15T09:00:00.000Z"
+    "ultima_movimentacao": "2026-12-16T16:15:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 8,
-    "manobras_180d": 22,
-    "manobras_365d": 30,
+    "manobras_30d": 9,
+    "manobras_180d": 23,
+    "manobras_365d": 31,
     "entradas_30d": 1,
     "saidas_30d": 1,
-    "mudancas_30d": 6,
+    "mudancas_30d": 7,
     "entradas_365d": 10,
     "saidas_365d": 9,
     "ultima_entrada": "2026-12-04T15:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 94.5
   },
   "historico_recente": [
+    {
+      "data": "2026-12-16T16:15:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "Fundeio - 2F06 - LARGO OESTE"
+    },
     {
       "data": "2026-12-15T09:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "-",
       "para": "ESMC - MacLaren Ponta da Areia"
-    },
-    {
-      "data": "2026-09-04T15:05:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "ESPR - MacLaren Ilha da Conceição",
-      "para": "-"
     }
   ]
 }
