@@ -1,29 +1,36 @@
 {
   "imo": "9573440",
   "navio": "NORMAND CARIOCA",
-  "gerado_em": "2026-12-17T03:25:23.176Z",
+  "gerado_em": "2026-12-17T10:16:25.850Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-16T17:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-17T09:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 32,
-    "manobras_365d": 48,
+    "manobras_30d": 3,
+    "manobras_180d": 33,
+    "manobras_365d": 49,
     "entradas_30d": 1,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 0,
     "entradas_365d": 13,
-    "saidas_365d": 13,
+    "saidas_365d": 14,
     "ultima_entrada": "2026-12-16T17:00:00.000Z",
-    "ultima_saida": "2026-11-19T16:00:00.000Z",
-    "tempo_medio_estadia_horas": 257.6,
+    "ultima_saida": "2026-12-17T09:00:00.000Z",
+    "tempo_medio_estadia_horas": 239,
     "tempo_medio_fundeio_horas": 77.2
   },
   "historico_recente": [
+    {
+      "data": "2026-12-17T09:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-"
+    },
     {
       "data": "2026-12-16T17:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "-"
-    },
-    {
-      "data": "2026-10-03T20:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "TPBR - BRASCO",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }

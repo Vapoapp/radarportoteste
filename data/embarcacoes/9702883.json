@@ -1,29 +1,36 @@
 {
   "imo": "9702883",
   "navio": "CBO WISER (REB)",
-  "gerado_em": "2026-12-17T03:25:23.176Z",
+  "gerado_em": "2026-12-17T10:16:25.850Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-16T19:30:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-17T09:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 5,
-    "manobras_180d": 49,
-    "manobras_365d": 70,
+    "manobras_30d": 6,
+    "manobras_180d": 50,
+    "manobras_365d": 71,
     "entradas_30d": 2,
-    "saidas_30d": 2,
+    "saidas_30d": 3,
     "mudancas_30d": 1,
     "entradas_365d": 28,
-    "saidas_365d": 28,
+    "saidas_365d": 29,
     "ultima_entrada": "2026-12-16T19:30:00.000Z",
-    "ultima_saida": "2026-12-16T11:30:00.000Z",
-    "tempo_medio_estadia_horas": 51.7,
-    "tempo_medio_fundeio_horas": 31.8
+    "ultima_saida": "2026-12-17T09:30:00.000Z",
+    "tempo_medio_estadia_horas": 50.3,
+    "tempo_medio_fundeio_horas": 30.6
   },
   "historico_recente": [
+    {
+      "data": "2026-12-17T09:30:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
     {
       "data": "2026-12-16T19:30:00.000Z",
       "tipo": "ENTRADA",
@@ -85,13 +92,6 @@
       "tipo": "MUDANÇA",
       "porto": "Rio de Janeiro",
       "de": "2TS1 - Terminal Siderúrgico parte 1",
-      "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-27T15:15:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
     }
   ]

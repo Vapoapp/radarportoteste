@@ -1,29 +1,36 @@
 {
   "imo": "9672636",
   "navio": "HOS BRASS RING",
-  "gerado_em": "2026-12-17T03:25:23.176Z",
+  "gerado_em": "2026-12-17T10:16:25.850Z",
   "estado_atual": {
-    "porto": "Niterói",
+    "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "ESMA - ESTALEIRO MAUÁ",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-05T11:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-17T05:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 0,
-    "manobras_180d": 18,
-    "manobras_365d": 27,
+    "manobras_30d": 1,
+    "manobras_180d": 19,
+    "manobras_365d": 28,
     "entradas_30d": 0,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 0,
     "entradas_365d": 10,
-    "saidas_365d": 9,
+    "saidas_365d": 10,
     "ultima_entrada": "2026-11-05T11:00:00.000Z",
-    "ultima_saida": "2026-11-04T10:00:00.000Z",
+    "ultima_saida": "2026-12-17T05:00:00.000Z",
     "tempo_medio_estadia_horas": 68.7,
     "tempo_medio_fundeio_horas": 256.7
   },
   "historico_recente": [
+    {
+      "data": "2026-12-17T05:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "-"
+    },
     {
       "data": "2026-11-05T11:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "ESPR - MacLaren Ilha da Conceição"
-    },
-    {
-      "data": "2026-08-26T20:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Niterói",
-      "de": "ESBA - ESTALEIRO BASE A. CASTRO E SILVA",
-      "para": "-"
     }
   ]
 }
