@@ -1,21 +1,21 @@
 {
   "imo": "9642590",
   "navio": "PINGUIM",
-  "gerado_em": "2026-12-17T10:16:25.850Z",
+  "gerado_em": "2026-12-17T16:40:14.317Z",
   "estado_atual": {
-    "porto": "Niterói",
-    "em_fundeio": false,
-    "local": "ESMA - ESTALEIRO MAUÁ",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-05T18:30:00.000Z"
+    "porto": "Rio de Janeiro",
+    "em_fundeio": true,
+    "local": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-17T13:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 59,
-    "manobras_365d": 93,
+    "manobras_30d": 3,
+    "manobras_180d": 60,
+    "manobras_365d": 94,
     "entradas_30d": 1,
     "saidas_30d": 1,
-    "mudancas_30d": 0,
+    "mudancas_30d": 1,
     "entradas_365d": 22,
     "saidas_365d": 21,
     "ultima_entrada": "2026-12-05T18:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 32.6
   },
   "historico_recente": [
+    {
+      "data": "2026-12-17T13:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-12-05T18:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2P19 - Terminal Petrobrás SC",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-22T04:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2P19 - Terminal Petrobrás SC"
     }
   ]
 }

@@ -1,21 +1,21 @@
 {
   "imo": "9497127",
   "navio": "CAMPOS CONTENDER",
-  "gerado_em": "2026-12-17T10:16:25.850Z",
+  "gerado_em": "2026-12-17T16:40:14.317Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": true,
     "local": "Fundeio - 2F6A - LARGO",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-10T23:40:00.000Z"
+    "ultima_movimentacao": "2026-12-17T13:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 6,
-    "manobras_180d": 71,
-    "manobras_365d": 100,
+    "manobras_30d": 7,
+    "manobras_180d": 72,
+    "manobras_365d": 101,
     "entradas_30d": 2,
     "saidas_30d": 2,
-    "mudancas_30d": 2,
+    "mudancas_30d": 3,
     "entradas_365d": 44,
     "saidas_365d": 44,
     "ultima_entrada": "2026-12-06T00:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 46.4
   },
   "historico_recente": [
+    {
+      "data": "2026-12-17T13:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "ESEN - ESTALEIRO ENAVE / RENAVE",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-12-10T23:40:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "NIT - ATRACADO NITERÓI",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-13T07:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "NIT - ATRACADO NITERÓI"
     }
   ]
 }

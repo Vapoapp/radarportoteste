@@ -1,21 +1,21 @@
 {
   "imo": "9668738",
   "navio": "STARNAV CENTAURUS",
-  "gerado_em": "2026-12-17T10:16:25.850Z",
+  "gerado_em": "2026-12-17T16:40:14.317Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": false,
-    "local": "NIT - ATRACADO NITERÓI",
+    "em_fundeio": true,
+    "local": "Fundeio - 2F6A - LARGO",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-17T07:00:00.000Z"
+    "ultima_movimentacao": "2026-12-17T14:25:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 6,
-    "manobras_180d": 80,
-    "manobras_365d": 116,
+    "manobras_30d": 7,
+    "manobras_180d": 81,
+    "manobras_365d": 117,
     "entradas_30d": 1,
     "saidas_30d": 0,
-    "mudancas_30d": 5,
+    "mudancas_30d": 6,
     "entradas_365d": 27,
     "saidas_365d": 25,
     "ultima_entrada": "2026-12-11T07:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 24.1
   },
   "historico_recente": [
+    {
+      "data": "2026-12-17T14:25:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "NIT - ATRACADO NITERÓI",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-12-17T07:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-07T10:30:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "NIT - ATRACADO NITERÓI"
     }
   ]
 }
