@@ -4064,14 +4064,14 @@
     "navio": "HOS SPRINGFIELD",
     "navio_normalizado": "HOS SPRINGFIELD",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "destino_atual": "DOCKBRASIL - DOCKBRASIL",
     "agente_atual": "WILSON SONS SHIPPING SERVICES LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2026-08-16T23:00:00.000Z",
-    "ultimo_hash_evento": "1b8f1ca134f0199b5a733863d5f3cd5ab643f40af06db31aa1fca27cacb8cb19",
-    "atualizado_em": "2026-08-16T23:26:54.240Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-18T11:00:00.000Z",
+    "ultimo_hash_evento": "29a5d2deae54c142cdf581e0bbd3237d919931158c7f035125ca9f2aeb4dcf3b",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9347358": {
     "imo": "9347358",
@@ -4890,14 +4890,14 @@
     "navio": "A.H. CAMOGLI (REB)",
     "navio_normalizado": "A.H. CAMOGLI",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "2TS1 - Terminal Siderúrgico parte 1",
-    "destino_atual": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "TPBR - BRASCO",
+    "destino_atual": "-",
     "agente_atual": "CBO SERVIÇOS MARÍTIMOS LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2026-12-17T17:00:00.000Z",
-    "ultimo_hash_evento": "eeda2590ab4691d99b7b1aedede2e053c40f1537774a67954d813fb478117d45",
-    "atualizado_em": "2026-12-17T20:47:09.038Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-18T10:30:00.000Z",
+    "ultimo_hash_evento": "e974af64be4e2879372d473c7b7bb8dc80f6f875f28370061798a889545d9ff6",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9385489": {
     "imo": "9385489",
@@ -6228,6 +6228,20 @@
     "ultima_movimentacao_em": "2026-12-11T09:30:00.000Z",
     "ultimo_hash_evento": "16cae005c5c6ab43519acd63557c117fef43c9f1731fed39428c89b322a29b72",
     "atualizado_em": "2026-12-11T15:43:52.310Z"
+  },
+  "9432529": {
+    "imo": "9432529",
+    "navio": "OLYMPIA LOGGER",
+    "navio_normalizado": "OLYMPIA LOGGER",
+    "porto_atual": "Itaguaí",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+    "destino_atual": "-",
+    "agente_atual": "ORION RODOS MARITIMA E PORTUARIA LTDA",
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-18T11:00:00.000Z",
+    "ultimo_hash_evento": "53496896e5b2f630b9cce6d36f4aad2650253c4da08f1bb8785d0ff61eb9b78c",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9433327": {
     "imo": "9433327",
@@ -7656,6 +7670,20 @@
     "ultima_movimentacao_em": "2026-11-21T22:30:00.000Z",
     "ultimo_hash_evento": "6c428d4e3ef94ad95eb5ab2e71d0dd7a9aae1de678c1dccf3b912de5bb3699c6",
     "atualizado_em": "2026-11-22T02:05:21.915Z"
+  },
+  "9476630": {
+    "imo": "9476630",
+    "navio": "JIUHUA BRUSSEL",
+    "navio_normalizado": "JIUHUA BRUSSEL",
+    "porto_atual": "Itaguaí",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "Fundeio - 5FB1 - Área de Fundeio B1",
+    "agente_atual": "THP SHIPPING AND LOGISTICS LTDA",
+    "em_fundeio": true,
+    "ultima_movimentacao_em": "2026-12-18T15:30:00.000Z",
+    "ultimo_hash_evento": "07233caebeba31d3c3b3aae646ec15b55b99caa7e0352d9126824c7a24bf2704",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9476812": {
     "imo": "9476812",
@@ -9357,13 +9385,13 @@
     "navio_normalizado": "SANTOS SOLUTION",
     "porto_atual": "Rio de Janeiro",
     "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "origem_atual": "2PAL - Terminal Petrobras AL",
     "destino_atual": "-",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-16T16:00:00.000Z",
-    "ultimo_hash_evento": "9a94fd44cdb1fe3b60034ddba244bcba317c0fab2c1329da62df113ea6b0b8dc",
-    "atualizado_em": "2026-12-16T17:15:57.904Z"
+    "ultima_movimentacao_em": "2026-12-18T16:00:00.000Z",
+    "ultimo_hash_evento": "a00a4e937b63f0c6ccccaef483dc5e9fdcd45a621ad7d41c56f97f3e800cb143",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9530216": {
     "imo": "9530216",
@@ -11801,6 +11829,20 @@
     "ultimo_hash_evento": "f3772c8b8972a2e8930c7e91ce83a768d4459d9f1d6c0fba677610661c03a640",
     "atualizado_em": "2026-09-28T07:18:24.743Z"
   },
+  "9614983": {
+    "imo": "9614983",
+    "navio": "African Seto",
+    "navio_normalizado": "AFRICAN SETO",
+    "porto_atual": "Itaguaí",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "TPTE - TERNIUM - THYSSENKRUPP CSA SIDERURGICA DO ATLANTICO",
+    "agente_atual": "ORION RODOS MARITIMA E PORTUARIA LTDA",
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-18T13:30:00.000Z",
+    "ultimo_hash_evento": "3df0a4666c298563262adccd8a3c488129b45736e550f13fddb6933b87e4887a",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
+  },
   "9616187": {
     "imo": "9616187",
     "navio": "SCOTSMAN TIDE (REB)",
@@ -12338,14 +12380,14 @@
     "navio": "XIAMEN EXPRESS",
     "navio_normalizado": "XIAMEN EXPRESS",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "2C22 - TECON 2 - MRIO",
-    "destino_atual": "-",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "2C22 - TECON 2 - MRIO",
     "agente_atual": "ROCHAMAR AGÊNCIA MARÍTIMA S.A.",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-09-29T13:00:00.000Z",
-    "ultimo_hash_evento": "ab8ac9b0a3819eb5af47c46c637ad74a3e7ca6e61ac96dfb09b0c3cabbeeccca",
-    "atualizado_em": "2026-09-29T13:23:47.989Z"
+    "ultima_movimentacao_em": "2026-12-18T16:00:00.000Z",
+    "ultimo_hash_evento": "186c4d33fc33846cc763b4e82845ad3281469676f4f8d5f6a71ba1a9b02c4d21",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9630705": {
     "imo": "9630705",
@@ -14228,14 +14270,14 @@
     "navio": "BRAM BUCCANEER",
     "navio_normalizado": "BRAM BUCCANEER",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "2P15 - Terminal Petrobrás (Armazém 15)",
-    "destino_atual": "-",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "destino_atual": "NIT - ATRACADO NITERÓI",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-12T16:00:00.000Z",
-    "ultimo_hash_evento": "2593b393582d4e9e0357fdf9f1a61b329644787308a6772561e0e6b62d3d51b1",
-    "atualizado_em": "2026-12-12T23:26:49.929Z"
+    "ultima_movimentacao_em": "2026-12-18T14:00:00.000Z",
+    "ultimo_hash_evento": "d737d35c1a359ae1df821cba9f989540fff7161741a74a7fc95ed8fcfcc30764",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9690884": {
     "imo": "9690884",
@@ -17070,14 +17112,14 @@
     "navio": "POSIDONIA LEOPARD (REB)",
     "navio_normalizado": "POSIDONIA LEOPARD",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "2P19 - Terminal Petrobrás SC",
-    "destino_atual": "-",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "Fundeio - 2F06 - LARGO OESTE",
     "agente_atual": "HOSKEN SERVICOS MARITIMOS LTDA",
-    "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-13T16:00:00.000Z",
-    "ultimo_hash_evento": "523d4c2e850d5b328f8f08b478f7cc43edd6d00d5ef219e9af6a7e17d945e641",
-    "atualizado_em": "2026-12-14T01:51:36.206Z"
+    "em_fundeio": true,
+    "ultima_movimentacao_em": "2026-12-18T12:00:00.000Z",
+    "ultimo_hash_evento": "96a2a0f6a4052a961e2d14ad33c9f320fe3975afb99e3f637f0e0926f4fc98ba",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9762845": {
     "imo": "9762845",
@@ -20052,14 +20094,14 @@
     "navio": "SOUTHERN XANTIS",
     "navio_normalizado": "SOUTHERN XANTIS",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "TPS2 - PETROBRAS PS2",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "TPS2 - PETROBRAS PS2",
+    "destino_atual": "-",
     "agente_atual": "ORION RODOS MARITIMA E PORTUARIA LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-16T10:30:00.000Z",
-    "ultimo_hash_evento": "0441d68201099bb387dc71aa23a0321288fb6fd3a1d38af96e629b2a4095f70f",
-    "atualizado_em": "2026-12-16T17:15:57.904Z"
+    "ultima_movimentacao_em": "2026-12-18T14:00:00.000Z",
+    "ultimo_hash_evento": "671db204f8a4e453032d91cccdbd6130ffa3efef47d4ced0b098981dc925138b",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9883821": {
     "imo": "9883821",
@@ -22614,14 +22656,14 @@
     "navio": "CMA CGM SILVER",
     "navio_normalizado": "CMA CGM SILVER",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
-    "destino_atual": "Fundeio - 2F01 - Visita",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "Fundeio - 2F01 - Visita",
+    "destino_atual": "-",
     "agente_atual": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2026-12-18T04:00:00.000Z",
-    "ultimo_hash_evento": "aaec5846406421d4d73aed0bffc7933b5131f2dafc4a3f13b2527c60b405bc02",
-    "atualizado_em": "2026-12-18T10:22:47.471Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-18T13:00:00.000Z",
+    "ultimo_hash_evento": "2d46627275c63b40f9fb6f5405fd4177c49a68832fa89bfc33eebb6ea9d5ba2b",
+    "atualizado_em": "2026-12-18T16:23:47.589Z"
   },
   "9997919": {
     "imo": "9997919",

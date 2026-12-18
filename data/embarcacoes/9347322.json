@@ -1,21 +1,21 @@
 {
   "imo": "9347322",
   "navio": "HOS SPRINGFIELD",
-  "gerado_em": "2026-12-18T10:22:47.471Z",
+  "gerado_em": "2026-12-18T16:23:47.589Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-08-16T23:00:00.000Z"
+    "em_fundeio": false,
+    "local": "DOCKBRASIL - DOCKBRASIL",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-18T11:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 0,
-    "manobras_180d": 15,
-    "manobras_365d": 16,
+    "manobras_30d": 1,
+    "manobras_180d": 16,
+    "manobras_365d": 17,
     "entradas_30d": 0,
     "saidas_30d": 0,
-    "mudancas_30d": 0,
+    "mudancas_30d": 1,
     "entradas_365d": 8,
     "saidas_365d": 8,
     "ultima_entrada": "2026-08-16T23:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 77.1
   },
   "historico_recente": [
+    {
+      "data": "2026-12-18T11:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "DOCKBRASIL - DOCKBRASIL"
+    },
     {
       "data": "2026-08-16T23:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "-",
       "para": "ESMA - ESTALEIRO MAUÁ"
-    },
-    {
-      "data": "2026-07-08T20:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }
