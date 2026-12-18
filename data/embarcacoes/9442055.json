@@ -1,21 +1,21 @@
 {
   "imo": "9442055",
   "navio": "TALHA-MAR",
-  "gerado_em": "2026-12-18T16:23:47.589Z",
+  "gerado_em": "2026-12-18T20:39:59.504Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
     "local": "2P19 - Terminal Petrobrás SC",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-16T17:00:00.000Z"
+    "ultima_movimentacao": "2026-12-18T19:40:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 11,
-    "manobras_180d": 73,
-    "manobras_365d": 117,
+    "manobras_30d": 12,
+    "manobras_180d": 74,
+    "manobras_365d": 118,
     "entradas_30d": 3,
     "saidas_30d": 2,
-    "mudancas_30d": 6,
+    "mudancas_30d": 7,
     "entradas_365d": 29,
     "saidas_365d": 28,
     "ultima_entrada": "2026-12-13T23:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 32.9
   },
   "historico_recente": [
+    {
+      "data": "2026-12-18T19:40:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "2P19 - Terminal Petrobrás SC"
+    },
     {
       "data": "2026-12-16T17:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
       "para": "Fundeio - 2F06 - LARGO OESTE"
-    },
-    {
-      "data": "2026-11-27T22:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "2P19 - Terminal Petrobrás SC",
-      "para": "NIT - ATRACADO NITERÓI"
     }
   ]
 }
