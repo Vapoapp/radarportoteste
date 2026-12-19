@@ -1,29 +1,36 @@
 {
   "imo": "9274874",
   "navio": "NORMAND TOPAZIO",
-  "gerado_em": "2026-12-19T03:14:31.844Z",
+  "gerado_em": "2026-12-19T09:18:22.857Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-11-04T00:45:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-19T09:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 0,
-    "manobras_180d": 11,
-    "manobras_365d": 26,
+    "manobras_30d": 1,
+    "manobras_180d": 12,
+    "manobras_365d": 27,
     "entradas_30d": 0,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 0,
     "entradas_365d": 12,
-    "saidas_365d": 11,
+    "saidas_365d": 12,
     "ultima_entrada": "2026-11-04T00:45:00.000Z",
-    "ultima_saida": "2026-11-02T23:30:00.000Z",
+    "ultima_saida": "2026-12-19T09:00:00.000Z",
     "tempo_medio_estadia_horas": 53.4,
     "tempo_medio_fundeio_horas": 48.7
   },
   "historico_recente": [
+    {
+      "data": "2026-12-19T09:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
     {
       "data": "2026-11-04T00:45:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-07-04T00:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }
