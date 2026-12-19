@@ -4260,14 +4260,14 @@
     "navio": "LOG-IN PANTANAL (REB)",
     "navio_normalizado": "LOG-IN PANTANAL",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "2C11 - TECON - ICTSI 1",
-    "destino_atual": "2C21 - TECON 3 - MRIO",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2C21 - TECON 3 - MRIO",
+    "destino_atual": "-",
     "agente_atual": "MSC MEDITERRANEAN",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-19T12:30:00.000Z",
-    "ultimo_hash_evento": "77da0051a9d3970d3c0ce6d775f72285c8663e8b4fbf14117a3c9ecee8a3ec64",
-    "atualizado_em": "2026-12-19T15:03:32.036Z"
+    "ultima_movimentacao_em": "2026-12-19T18:00:00.000Z",
+    "ultimo_hash_evento": "95b2a4f6cc072c5c1bda42416660105d956405b14a1d2e086da508a8030346ae",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
   },
   "9353204": {
     "imo": "9353204",
@@ -6038,14 +6038,14 @@
     "navio": "ONE MAGNIFICENCE",
     "navio_normalizado": "ONE MAGNIFICENCE",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "2C22 - TECON 2 - MRIO",
-    "destino_atual": "-",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "2C21 - TECON 3 - MRIO",
     "agente_atual": "UNIMAR AGENCIAMENTOS MARITIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-10T13:00:00.000Z",
-    "ultimo_hash_evento": "66c536e8e931a74bcfeeea235785d8158a8659fa00803f27781d917a7c100adb",
-    "atualizado_em": "2026-12-11T00:36:23.272Z"
+    "ultima_movimentacao_em": "2026-12-19T18:00:00.000Z",
+    "ultimo_hash_evento": "7c7851db6466fe61682b9a5b8fc2c31cecbe0e6d5b666dd8c08962c6613853ba",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
   },
   "9424936": {
     "imo": "9424936",
@@ -9412,14 +9412,14 @@
     "navio": "SANTOS SOLUTION",
     "navio_normalizado": "SANTOS SOLUTION",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "destino_atual": "2P15 - Terminal Petrobrás (Armazém 15)",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2026-12-18T21:00:00.000Z",
-    "ultimo_hash_evento": "9d2f20e53e6c1b5a11822329f57f9e7ce583e3a36938bf51f0df225258912553",
-    "atualizado_em": "2026-12-18T23:53:50.038Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-19T15:00:00.000Z",
+    "ultimo_hash_evento": "b81a3f53908f9f3fd23c303224b49477c2255f6d13e1b7e6291fd02de7098946",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
   },
   "9530216": {
     "imo": "9530216",
@@ -12599,6 +12599,20 @@
     "ultimo_hash_evento": "37372924ab92d36831b6b44463a99844fb710c1ac32b14ff8b685739f384ea1f",
     "atualizado_em": "2026-10-15T11:56:02.499Z"
   },
+  "9637791": {
+    "imo": "9637791",
+    "navio": "GH VISION",
+    "navio_normalizado": "GH VISION",
+    "porto_atual": "Itaguaí",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "TPPS - PORTO SUDESTE - PORTO SUDESTE DO BRASIL S.A.",
+    "destino_atual": "-",
+    "agente_atual": "L.M.A. SHIPPING  CONSULTING",
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-19T16:00:00.000Z",
+    "ultimo_hash_evento": "703ba95fc1549a6c078d951d1167ce52e9d4488a859863a5b9332dc687498409",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
+  },
   "9638056": {
     "imo": "9638056",
     "navio": "MAY OLDENDORFF",
@@ -15418,14 +15432,14 @@
     "navio": "STARNAV ANDROMEDA",
     "navio_normalizado": "STARNAV ANDROMEDA",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "2P19 - Terminal Petrobrás SC",
-    "destino_atual": "-",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "Fundeio - 2F6A - LARGO",
     "agente_atual": "STARNAV SERVIÇOS MARITIMOS LTDA",
-    "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-10T12:00:00.000Z",
-    "ultimo_hash_evento": "a9fb621aa3be6962d0a7793529691ac9da3b26fd5a7cf6da181f6c2ca0cfa725",
-    "atualizado_em": "2026-12-11T00:36:23.272Z"
+    "em_fundeio": true,
+    "ultima_movimentacao_em": "2026-12-19T18:30:00.000Z",
+    "ultimo_hash_evento": "16117ddab37f00fa35150c8d7743c3c86c4dd5c88b4fa85fb7ccd0bcae5c37d1",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
   },
   "9715751": {
     "imo": "9715751",
@@ -15433,13 +15447,13 @@
     "navio_normalizado": "STARNAV PHOENIX",
     "porto_atual": "Rio de Janeiro",
     "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "2P15 - Terminal Petrobrás (Armazém 15)",
-    "destino_atual": "Fundeio - 2F6A - LARGO",
+    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "destino_atual": "2TS2 - Terminal Siderúrgico parte 2 a 6",
     "agente_atual": "STARNAV SERVIÇOS MARITIMOS LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2026-12-19T03:00:00.000Z",
-    "ultimo_hash_evento": "0b24f26dd5d98a72a0f36572a283b422bc4c9e85b4aed50c3957ede14ecd3830",
-    "atualizado_em": "2026-12-19T03:14:31.844Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-19T18:00:00.000Z",
+    "ultimo_hash_evento": "9f7eb379e2a03389b06b8744c662ce0157b44dfbe7a5c6176e5b04abe2927efa",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
   },
   "9717694": {
     "imo": "9717694",
@@ -17554,6 +17568,20 @@
     "ultima_movimentacao_em": "2026-10-28T15:00:00.000Z",
     "ultimo_hash_evento": "0868bf04bb5b8976466512d32729221f3629bba0574e298b0924a1ba0824f56d",
     "atualizado_em": "2026-10-28T17:12:40.510Z"
+  },
+  "9778179": {
+    "imo": "9778179",
+    "navio": "OCEANICASUB IV",
+    "navio_normalizado": "OCEANICASUB IV",
+    "porto_atual": "Niterói",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+    "agente_atual": "OCEANICA ENGENHARIA E CONSULTORIA S.A.",
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-19T11:30:00.000Z",
+    "ultimo_hash_evento": "ac40b80d2aa98e649e1bec7b6159704e5b1be7aded8551fdc54a8e1285c75fa1",
+    "atualizado_em": "2026-12-19T19:03:40.482Z"
   },
   "9778181": {
     "imo": "9778181",
