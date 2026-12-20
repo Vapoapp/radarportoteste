@@ -1,21 +1,21 @@
 {
   "imo": "9188130",
   "navio": "BRAM NATAL (REB)",
-  "gerado_em": "2026-12-19T22:00:30.804Z",
+  "gerado_em": "2026-12-20T00:42:34.669Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
     "local": "NIT - ATRACADO NITERÓI",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-19T22:00:00.000Z"
+    "ultima_movimentacao": "2026-12-20T00:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 64,
-    "manobras_365d": 86,
+    "manobras_30d": 3,
+    "manobras_180d": 65,
+    "manobras_365d": 87,
     "entradas_30d": 0,
     "saidas_30d": 0,
-    "mudancas_30d": 2,
+    "mudancas_30d": 3,
     "entradas_365d": 23,
     "saidas_365d": 20,
     "ultima_entrada": "2026-11-19T21:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 51.9
   },
   "historico_recente": [
+    {
+      "data": "2026-12-20T00:30:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "NIT - ATRACADO NITERÓI",
+      "para": "NIT - ATRACADO NITERÓI"
+    },
     {
       "data": "2026-12-19T22:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-07T04:20:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "NIT - ATRACADO NITERÓI",
-      "para": "-"
     }
   ]
 }
