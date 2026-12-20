@@ -1,21 +1,21 @@
 {
   "imo": "9664299",
   "navio": "BRAM BRASILIA",
-  "gerado_em": "2026-12-20T19:58:27.505Z",
+  "gerado_em": "2026-12-20T23:11:39.413Z",
   "estado_atual": {
     "porto": "Niterói",
-    "em_fundeio": false,
-    "local": "4103 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-20T07:30:00.000Z"
+    "em_fundeio": true,
+    "local": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-20T20:20:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 13,
-    "manobras_180d": 77,
-    "manobras_365d": 120,
+    "manobras_30d": 14,
+    "manobras_180d": 78,
+    "manobras_365d": 121,
     "entradas_30d": 4,
     "saidas_30d": 3,
-    "mudancas_30d": 6,
+    "mudancas_30d": 7,
     "entradas_365d": 27,
     "saidas_365d": 25,
     "ultima_entrada": "2026-12-20T07:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 26.3
   },
   "historico_recente": [
+    {
+      "data": "2026-12-20T20:20:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Niterói",
+      "de": "4103 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-12-20T07:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-25T17:40:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }
