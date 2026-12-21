@@ -1,29 +1,36 @@
 {
   "imo": "9715725",
   "navio": "STARNAV TAURUS",
-  "gerado_em": "2026-12-21T08:44:28.110Z",
+  "gerado_em": "2026-12-21T18:14:19.550Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-20T13:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-21T18:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 7,
-    "manobras_180d": 55,
-    "manobras_365d": 97,
+    "manobras_30d": 8,
+    "manobras_180d": 56,
+    "manobras_365d": 98,
     "entradas_30d": 2,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 4,
     "entradas_365d": 25,
-    "saidas_365d": 24,
+    "saidas_365d": 25,
     "ultima_entrada": "2026-12-09T11:30:00.000Z",
-    "ultima_saida": "2026-11-24T12:00:00.000Z",
-    "tempo_medio_estadia_horas": 77.7,
+    "ultima_saida": "2026-12-21T18:00:00.000Z",
+    "tempo_medio_estadia_horas": 86.8,
     "tempo_medio_fundeio_horas": 34.2
   },
   "historico_recente": [
+    {
+      "data": "2026-12-21T18:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-"
+    },
     {
       "data": "2026-12-20T13:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2PAL - Terminal Petrobras AL",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-11-13T17:35:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2PAL - Terminal Petrobras AL"
     }
   ]
 }
