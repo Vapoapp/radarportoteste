@@ -1,29 +1,36 @@
 {
   "imo": "9690432",
   "navio": "BRAM BUCCANEER",
-  "gerado_em": "2026-12-21T18:14:19.550Z",
+  "gerado_em": "2026-12-22T00:40:47.769Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
+    "em_fundeio": false,
+    "local": "TPBR - BRASCO",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-21T00:00:00.000Z"
+    "ultima_movimentacao": "2026-12-21T21:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 14,
-    "manobras_180d": 43,
-    "manobras_365d": 43,
+    "manobras_30d": 15,
+    "manobras_180d": 44,
+    "manobras_365d": 44,
     "entradas_30d": 3,
     "saidas_30d": 2,
-    "mudancas_30d": 9,
+    "mudancas_30d": 10,
     "entradas_365d": 9,
     "saidas_365d": 8,
     "ultima_entrada": "2026-12-18T13:00:00.000Z",
     "ultima_saida": "2026-12-12T16:00:00.000Z",
     "tempo_medio_estadia_horas": 87,
-    "tempo_medio_fundeio_horas": 31
+    "tempo_medio_fundeio_horas": 30.3
   },
   "historico_recente": [
+    {
+      "data": "2026-12-21T21:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "TPBR - BRASCO"
+    },
     {
       "data": "2026-12-21T00:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "-",
       "para": "4103 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A."
-    },
-    {
-      "data": "2026-11-27T10:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }
