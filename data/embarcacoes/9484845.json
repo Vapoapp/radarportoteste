@@ -1,29 +1,36 @@
 {
   "imo": "9484845",
   "navio": "STRIL EXPLORER (REB)",
-  "gerado_em": "2026-12-22T20:38:40.709Z",
+  "gerado_em": "2026-12-23T00:44:28.974Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2N05 - Armazém 6",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-22T10:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-22T22:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 5,
-    "manobras_180d": 18,
-    "manobras_365d": 27,
+    "manobras_30d": 6,
+    "manobras_180d": 19,
+    "manobras_365d": 28,
     "entradas_30d": 3,
-    "saidas_30d": 2,
+    "saidas_30d": 3,
     "mudancas_30d": 0,
     "entradas_365d": 14,
-    "saidas_365d": 12,
+    "saidas_365d": 13,
     "ultima_entrada": "2026-12-22T10:00:00.000Z",
-    "ultima_saida": "2026-12-10T23:00:00.000Z",
-    "tempo_medio_estadia_horas": 46.4,
+    "ultima_saida": "2026-12-22T22:00:00.000Z",
+    "tempo_medio_estadia_horas": 43.7,
     "tempo_medio_fundeio_horas": 30
   },
   "historico_recente": [
+    {
+      "data": "2026-12-22T22:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2N05 - Armazém 6",
+      "para": "-"
+    },
     {
       "data": "2026-12-22T10:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2N11 - Armazém 13"
-    },
-    {
-      "data": "2026-10-14T00:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "TPIM - MOCANGUE",
-      "para": "-"
     }
   ]
 }

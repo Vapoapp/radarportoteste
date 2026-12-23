@@ -1,29 +1,36 @@
 {
   "imo": "9642590",
   "navio": "PINGUIM",
-  "gerado_em": "2026-12-22T20:38:40.709Z",
+  "gerado_em": "2026-12-23T00:44:28.974Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-22T05:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-22T22:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 5,
-    "manobras_180d": 59,
-    "manobras_365d": 96,
+    "manobras_30d": 6,
+    "manobras_180d": 60,
+    "manobras_365d": 97,
     "entradas_30d": 1,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 3,
     "entradas_365d": 22,
-    "saidas_365d": 21,
+    "saidas_365d": 22,
     "ultima_entrada": "2026-12-05T18:30:00.000Z",
-    "ultima_saida": "2026-12-04T10:00:00.000Z",
+    "ultima_saida": "2026-12-22T22:00:00.000Z",
     "tempo_medio_estadia_horas": 122.4,
     "tempo_medio_fundeio_horas": 34.9
   },
   "historico_recente": [
+    {
+      "data": "2026-12-22T22:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-"
+    },
     {
       "data": "2026-12-22T05:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-24T23:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2P19 - Terminal Petrobrás SC",
-      "para": "-"
     }
   ]
 }
