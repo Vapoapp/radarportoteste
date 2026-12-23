@@ -1,29 +1,36 @@
 {
   "imo": "9628154",
   "navio": "VALOR",
-  "gerado_em": "2026-12-23T14:16:32.712Z",
+  "gerado_em": "2026-12-23T19:59:36.306Z",
   "estado_atual": {
-    "porto": "Itaguaí",
+    "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "-",
-    "ultimo_tipo_evento": "SAÍDA",
-    "ultima_movimentacao": "2026-12-18T17:30:00.000Z"
+    "local": "2C22 - TECON 2 - MRIO",
+    "ultimo_tipo_evento": "ENTRADA",
+    "ultima_movimentacao": "2026-12-23T16:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 8,
-    "manobras_365d": 12,
-    "entradas_30d": 1,
+    "manobras_30d": 3,
+    "manobras_180d": 9,
+    "manobras_365d": 13,
+    "entradas_30d": 2,
     "saidas_30d": 1,
     "mudancas_30d": 0,
-    "entradas_365d": 6,
+    "entradas_365d": 7,
     "saidas_365d": 6,
-    "ultima_entrada": "2026-12-17T03:00:00.000Z",
+    "ultima_entrada": "2026-12-23T16:00:00.000Z",
     "ultima_saida": "2026-12-18T17:30:00.000Z",
     "tempo_medio_estadia_horas": 19.9,
     "tempo_medio_fundeio_horas": null
   },
   "historico_recente": [
+    {
+      "data": "2026-12-23T16:00:00.000Z",
+      "tipo": "ENTRADA",
+      "porto": "Rio de Janeiro",
+      "de": "-",
+      "para": "2C22 - TECON 2 - MRIO"
+    },
     {
       "data": "2026-12-18T17:30:00.000Z",
       "tipo": "SAÍDA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2C21 - TECON 3 - MRIO",
       "para": "-"
-    },
-    {
-      "data": "2026-06-10T19:30:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
-      "para": "2C21 - TECON 3 - MRIO"
     }
   ]
 }
