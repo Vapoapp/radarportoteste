@@ -1,29 +1,36 @@
 {
   "imo": "9477402",
   "navio": "CBO ANITA",
-  "gerado_em": "2026-12-23T06:35:23.041Z",
+  "gerado_em": "2026-12-23T14:16:32.712Z",
   "estado_atual": {
-    "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-23T06:00:00.000Z"
+    "porto": "Niterói",
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-23T13:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 5,
-    "manobras_180d": 44,
-    "manobras_365d": 74,
+    "manobras_30d": 6,
+    "manobras_180d": 45,
+    "manobras_365d": 75,
     "entradas_30d": 1,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 3,
     "entradas_365d": 21,
-    "saidas_365d": 20,
+    "saidas_365d": 21,
     "ultima_entrada": "2026-12-20T21:00:00.000Z",
-    "ultima_saida": "2026-12-14T06:00:00.000Z",
+    "ultima_saida": "2026-12-23T13:00:00.000Z",
     "tempo_medio_estadia_horas": 136.9,
-    "tempo_medio_fundeio_horas": 53.1
+    "tempo_medio_fundeio_horas": 51.4
   },
   "historico_recente": [
+    {
+      "data": "2026-12-23T13:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Niterói",
+      "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
+      "para": "-"
+    },
     {
       "data": "2026-12-23T06:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-26T20:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "TPBR - BRASCO",
-      "para": "-"
     }
   ]
 }
