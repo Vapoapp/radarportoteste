@@ -1,29 +1,36 @@
 {
   "imo": "9710945",
   "navio": "SEACOR NILE (REB)",
-  "gerado_em": "2026-12-24T05:56:05.216Z",
+  "gerado_em": "2026-12-24T13:13:57.575Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-22T21:30:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-24T13:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 3,
-    "manobras_180d": 73,
-    "manobras_365d": 104,
+    "manobras_30d": 4,
+    "manobras_180d": 74,
+    "manobras_365d": 105,
     "entradas_30d": 1,
-    "saidas_30d": 1,
+    "saidas_30d": 2,
     "mudancas_30d": 1,
     "entradas_365d": 26,
-    "saidas_365d": 27,
+    "saidas_365d": 28,
     "ultima_entrada": "2026-12-19T23:00:00.000Z",
-    "ultima_saida": "2026-12-16T16:00:00.000Z",
-    "tempo_medio_estadia_horas": 123.2,
+    "ultima_saida": "2026-12-24T13:00:00.000Z",
+    "tempo_medio_estadia_horas": 122.7,
     "tempo_medio_fundeio_horas": 58.9
   },
   "historico_recente": [
+    {
+      "data": "2026-12-24T13:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-"
+    },
     {
       "data": "2026-12-22T21:30:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2PAL - Terminal Petrobras AL",
       "para": "Fundeio - 2F06 - LARGO OESTE"
-    },
-    {
-      "data": "2026-11-16T13:45:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "2PAL - Terminal Petrobras AL"
     }
   ]
 }
