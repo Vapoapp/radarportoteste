@@ -1,21 +1,21 @@
 {
   "imo": "9762742",
   "navio": "POSIDONIA LEOPARD (REB)",
-  "gerado_em": "2026-12-23T19:59:36.306Z",
+  "gerado_em": "2026-12-24T00:07:10.951Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+    "local": "2P14 - Terminal Petrobrás (Armazém 14)",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-23T06:30:00.000Z"
+    "ultima_movimentacao": "2026-12-23T20:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 9,
-    "manobras_180d": 83,
-    "manobras_365d": 130,
+    "manobras_30d": 10,
+    "manobras_180d": 84,
+    "manobras_365d": 131,
     "entradas_30d": 3,
     "saidas_30d": 2,
-    "mudancas_30d": 4,
+    "mudancas_30d": 5,
     "entradas_365d": 34,
     "saidas_365d": 33,
     "ultima_entrada": "2026-12-22T12:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 38.2
   },
   "historico_recente": [
+    {
+      "data": "2026-12-23T20:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "para": "2P14 - Terminal Petrobrás (Armazém 14)"
+    },
     {
       "data": "2026-12-23T06:30:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE"
-    },
-    {
-      "data": "2026-11-23T09:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2P19 - Terminal Petrobrás SC",
-      "para": "-"
     }
   ]
 }
