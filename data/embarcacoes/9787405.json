@@ -1,29 +1,36 @@
 {
   "imo": "9787405",
   "navio": "PARDELA (REB)",
-  "gerado_em": "2026-12-24T13:13:57.575Z",
+  "gerado_em": "2026-12-24T19:32:01.087Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
+    "em_fundeio": false,
+    "local": "2P19 - Terminal Petrobrás SC",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-23T03:30:00.000Z"
+    "ultima_movimentacao": "2026-12-24T17:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 6,
-    "manobras_180d": 64,
-    "manobras_365d": 80,
+    "manobras_30d": 7,
+    "manobras_180d": 65,
+    "manobras_365d": 81,
     "entradas_30d": 2,
     "saidas_30d": 1,
-    "mudancas_30d": 3,
+    "mudancas_30d": 4,
     "entradas_365d": 19,
     "saidas_365d": 18,
     "ultima_entrada": "2026-12-22T16:00:00.000Z",
     "ultima_saida": "2026-12-10T15:00:00.000Z",
     "tempo_medio_estadia_horas": 128.5,
-    "tempo_medio_fundeio_horas": 55.3
+    "tempo_medio_fundeio_horas": 54.7
   },
   "historico_recente": [
+    {
+      "data": "2026-12-24T17:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2P19 - Terminal Petrobrás SC"
+    },
     {
       "data": "2026-12-23T03:30:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "2P19 - Terminal Petrobrás SC"
-    },
-    {
-      "data": "2026-11-22T02:00:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }
