@@ -131,13 +131,13 @@
     "navio_normalizado": "BRAM RIO",
     "porto_atual": "Rio de Janeiro",
     "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "Fundeio - 2F6A - LARGO",
-    "destino_atual": "2TS1 - Terminal Siderúrgico parte 1",
+    "origem_atual": "2PAL - Terminal Petrobras AL",
+    "destino_atual": "Fundeio - 2F6A - LARGO",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
-    "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-08T10:30:00.000Z",
-    "ultimo_hash_evento": "694d4644e03b67d96f3feada17bc61f5853efbba4abf72fe4e02c82f319f408d",
-    "atualizado_em": "2026-12-08T19:52:46.861Z"
+    "em_fundeio": true,
+    "ultima_movimentacao_em": "2026-12-24T05:00:00.000Z",
+    "ultimo_hash_evento": "6586873359f5d8a48b7ce584d718bbf4ce42cb90aba6f22b7b314c4595fe50c3",
+    "atualizado_em": "2026-12-24T05:56:05.216Z"
   },
   "1019931": {
     "imo": "1019931",
@@ -5086,14 +5086,14 @@
     "navio": "SKANDI SALVADOR",
     "navio_normalizado": "SKANDI SALVADOR",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "origem_atual": "2N05 - Armazém 6",
     "destino_atual": "2TS2 - Terminal Siderúrgico parte 2 a 6",
     "agente_atual": "SMART OFFSHORE AGÊNCIA MARÍTIMA DO BRASIL LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-15T09:00:00.000Z",
-    "ultimo_hash_evento": "3c8866a238dcfc43178d92a18b18d9b1622c97273a2283122c31037085174cd7",
-    "atualizado_em": "2026-12-15T12:53:47.603Z"
+    "ultima_movimentacao_em": "2026-12-24T04:00:00.000Z",
+    "ultimo_hash_evento": "cf6eeb8a0b4d570ba27f401c683bcd1b5b1fc562418294d2ca4802ec12608201",
+    "atualizado_em": "2026-12-24T05:56:05.216Z"
   },
   "9390551": {
     "imo": "9390551",
@@ -8586,14 +8586,14 @@
     "navio": "CAMPOS CONTENDER",
     "navio_normalizado": "CAMPOS CONTENDER",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "destino_atual": "-",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2026-12-22T07:30:00.000Z",
-    "ultimo_hash_evento": "7f3637035d466c0cc988a06d734464594bce3e31eaf19e8b3daea200343cc479",
-    "atualizado_em": "2026-12-22T14:54:37.820Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2026-12-24T05:00:00.000Z",
+    "ultimo_hash_evento": "0792b629d83679d3ce393ff78bd0cacbc3c9ac754ab42e8e73201b2c65fdc05e",
+    "atualizado_em": "2026-12-24T05:56:05.216Z"
   },
   "9497139": {
     "imo": "9497139",
@@ -12478,14 +12478,14 @@
     "navio": "POSIDONIA JAGUAR",
     "navio_normalizado": "POSIDONIA JAGUAR",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "Fundeio - 2F06 - LARGO OESTE",
-    "destino_atual": "2P19 - Terminal Petrobrás SC",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2P19 - Terminal Petrobrás SC",
+    "destino_atual": "-",
     "agente_atual": "HOSKEN SERVICOS MARITIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-13T23:00:00.000Z",
-    "ultimo_hash_evento": "6b774378f83dd1466e0dd37031416d6c23c3863ee8ccff05cd04752e204343f8",
-    "atualizado_em": "2026-12-14T01:51:36.206Z"
+    "ultima_movimentacao_em": "2026-12-24T03:10:00.000Z",
+    "ultimo_hash_evento": "2ed7ed6de6db8914c915b6b8eee555a4a67d1911ddf1ca3a790e1d37f71fbb18",
+    "atualizado_em": "2026-12-24T05:56:05.216Z"
   },
   "9630420": {
     "imo": "9630420",
@@ -17268,12 +17268,12 @@
     "porto_atual": "Rio de Janeiro",
     "ultimo_tipo_evento": "MUDANÇA",
     "origem_atual": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-    "destino_atual": "2P14 - Terminal Petrobrás (Armazém 14)",
+    "destino_atual": "2P19 - Terminal Petrobrás SC",
     "agente_atual": "HOSKEN SERVICOS MARITIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-23T20:00:00.000Z",
-    "ultimo_hash_evento": "5ab29f9646cd0cebc442685a104a0fef34fd550df6a92e1a23915b6bea435e3d",
-    "atualizado_em": "2026-12-24T00:07:10.951Z"
+    "ultima_movimentacao_em": "2026-12-24T04:00:00.000Z",
+    "ultimo_hash_evento": "671a82b7eb70979a39f5f432aac8881fdb395ec1af5136df847a2f5072efccd9",
+    "atualizado_em": "2026-12-24T05:56:05.216Z"
   },
   "9762845": {
     "imo": "9762845",
@@ -18400,14 +18400,14 @@
     "navio": "STARNAV HYDRA",
     "navio_normalizado": "STARNAV HYDRA",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "Fundeio - 2F6A - LARGO",
-    "destino_atual": "2TS1 - Terminal Siderúrgico parte 1",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2TS1 - Terminal Siderúrgico parte 1",
+    "destino_atual": "-",
     "agente_atual": "STARNAV SERVIÇOS MARITIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-23T08:00:00.000Z",
-    "ultimo_hash_evento": "4b8f5d7aa98c4cd225b25311d62e617156aa978555e4ac3177ba1de94b36336b",
-    "atualizado_em": "2026-12-23T14:16:32.712Z"
+    "ultima_movimentacao_em": "2026-12-24T03:00:00.000Z",
+    "ultimo_hash_evento": "1c83fbe23088420c51d5c531720e48a2214dc3503f4a46726ac1e0137a7f0219",
+    "atualizado_em": "2026-12-24T05:56:05.216Z"
   },
   "9799214": {
     "imo": "9799214",
