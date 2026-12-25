@@ -1,29 +1,36 @@
 {
   "imo": "9602875",
   "navio": "SEBASTIÃO CABOTO",
-  "gerado_em": "2026-12-25T17:27:57.687Z",
+  "gerado_em": "2026-12-25T22:04:10.447Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2C11 - TECON - ICTSI 1",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-24T11:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-25T21:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 1,
-    "manobras_180d": 11,
-    "manobras_365d": 17,
+    "manobras_30d": 2,
+    "manobras_180d": 12,
+    "manobras_365d": 18,
     "entradas_30d": 1,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 0,
     "entradas_365d": 9,
-    "saidas_365d": 8,
+    "saidas_365d": 9,
     "ultima_entrada": "2026-12-24T11:00:00.000Z",
-    "ultima_saida": "2026-10-30T22:00:00.000Z",
-    "tempo_medio_estadia_horas": 25,
+    "ultima_saida": "2026-12-25T21:00:00.000Z",
+    "tempo_medio_estadia_horas": 26,
     "tempo_medio_fundeio_horas": null
   },
   "historico_recente": [
+    {
+      "data": "2026-12-25T21:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2C11 - TECON - ICTSI 1",
+      "para": "-"
+    },
     {
       "data": "2026-12-24T11:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Itaguaí",
       "de": "-",
       "para": "302 - TECON - SEPETIBA TECON S.A."
-    },
-    {
-      "data": "2026-07-10T22:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Itaguaí",
-      "de": "303 - TECON - SEPETIBA TECON S.A.",
-      "para": "-"
     }
   ]
 }
