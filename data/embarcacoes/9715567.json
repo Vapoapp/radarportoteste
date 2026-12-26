@@ -1,29 +1,36 @@
 {
   "imo": "9715567",
   "navio": "CBO OCEANA",
-  "gerado_em": "2026-12-26T08:42:09.623Z",
+  "gerado_em": "2026-12-26T15:17:13.512Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2TS1 - Terminal Siderúrgico parte 1",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-26T02:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-26T11:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 2,
-    "manobras_180d": 50,
-    "manobras_365d": 76,
+    "manobras_30d": 3,
+    "manobras_180d": 51,
+    "manobras_365d": 77,
     "entradas_30d": 1,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 1,
     "entradas_365d": 20,
-    "saidas_365d": 21,
+    "saidas_365d": 22,
     "ultima_entrada": "2026-12-22T12:00:00.000Z",
-    "ultima_saida": "2026-11-26T22:00:00.000Z",
-    "tempo_medio_estadia_horas": 85.2,
+    "ultima_saida": "2026-12-26T11:00:00.000Z",
+    "tempo_medio_estadia_horas": 85.7,
     "tempo_medio_fundeio_horas": 42.8
   },
   "historico_recente": [
+    {
+      "data": "2026-12-26T11:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS1 - Terminal Siderúrgico parte 1",
+      "para": "-"
+    },
     {
       "data": "2026-12-26T02:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2P19 - Terminal Petrobrás SC",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-29T11:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2P19 - Terminal Petrobrás SC"
     }
   ]
 }

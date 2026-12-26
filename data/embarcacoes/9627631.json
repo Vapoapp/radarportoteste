@@ -1,21 +1,21 @@
 {
   "imo": "9627631",
   "navio": "CBO IPANEMA",
-  "gerado_em": "2026-12-26T08:42:09.623Z",
+  "gerado_em": "2026-12-26T15:17:13.512Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
     "local": "TPBR - BRASCO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-24T09:30:00.000Z"
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-26T10:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 13,
-    "manobras_180d": 56,
-    "manobras_365d": 104,
+    "manobras_30d": 14,
+    "manobras_180d": 57,
+    "manobras_365d": 105,
     "entradas_30d": 3,
     "saidas_30d": 2,
-    "mudancas_30d": 8,
+    "mudancas_30d": 9,
     "entradas_365d": 22,
     "saidas_365d": 21,
     "ultima_entrada": "2026-12-24T09:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 44.8
   },
   "historico_recente": [
+    {
+      "data": "2026-12-26T10:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "TPBR - BRASCO"
+    },
     {
       "data": "2026-12-24T09:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "TPBR - BRASCO"
-    },
-    {
-      "data": "2026-12-07T16:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Niterói",
-      "de": "4102 - TERMINAL NITSHORE - NITSHORE ENGENHARIA E SERVIÇOS PORTUÁRIOS S.A.",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }
