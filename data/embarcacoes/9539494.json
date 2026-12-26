@@ -1,29 +1,36 @@
 {
   "imo": "9539494",
   "navio": "MERCOSUL GUARUJÁ (CMA CGM LOME) (REB)",
-  "gerado_em": "2026-12-26T02:13:50.505Z",
+  "gerado_em": "2026-12-26T08:42:09.623Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-24T20:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-26T08:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 1,
-    "manobras_180d": 7,
-    "manobras_365d": 15,
+    "manobras_30d": 2,
+    "manobras_180d": 8,
+    "manobras_365d": 16,
     "entradas_30d": 1,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 0,
     "entradas_365d": 8,
-    "saidas_365d": 7,
+    "saidas_365d": 8,
     "ultima_entrada": "2026-12-24T20:00:00.000Z",
-    "ultima_saida": "2026-11-24T19:30:00.000Z",
-    "tempo_medio_estadia_horas": 19.3,
+    "ultima_saida": "2026-12-26T08:00:00.000Z",
+    "tempo_medio_estadia_horas": 21.6,
     "tempo_medio_fundeio_horas": null
   },
   "historico_recente": [
+    {
+      "data": "2026-12-26T08:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
+      "para": "-"
+    },
     {
       "data": "2026-12-24T20:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2C11 - TECON - ICTSI 1"
-    },
-    {
-      "data": "2026-05-11T13:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2C12 - TECON PROLONG - ICTSI - ICTSI RIO BRASILTERMINAL 1 S.A",
-      "para": "-"
     }
   ]
 }
