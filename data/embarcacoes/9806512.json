@@ -1,29 +1,50 @@
 {
   "imo": "9806512",
   "navio": "STARNAV DELPHINUS",
-  "gerado_em": "2026-12-27T08:56:31.827Z",
+  "gerado_em": "2026-12-27T15:51:55.002Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-27T07:30:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-27T15:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 1,
-    "manobras_180d": 13,
-    "manobras_365d": 28,
+    "manobras_30d": 4,
+    "manobras_180d": 16,
+    "manobras_365d": 31,
     "entradas_30d": 1,
-    "saidas_30d": 0,
-    "mudancas_30d": 0,
+    "saidas_30d": 1,
+    "mudancas_30d": 2,
     "entradas_365d": 11,
-    "saidas_365d": 10,
+    "saidas_365d": 11,
     "ultima_entrada": "2026-12-27T07:30:00.000Z",
-    "ultima_saida": "2026-10-17T12:00:00.000Z",
-    "tempo_medio_estadia_horas": 148.9,
-    "tempo_medio_fundeio_horas": 139.1
+    "ultima_saida": "2026-12-27T15:00:00.000Z",
+    "tempo_medio_estadia_horas": 134.8,
+    "tempo_medio_fundeio_horas": 114.3
   },
   "historico_recente": [
+    {
+      "data": "2026-12-27T15:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
+    {
+      "data": "2026-12-27T12:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
+    {
+      "data": "2026-12-27T09:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "2P19 - Terminal Petrobrás SC"
+    },
     {
       "data": "2026-12-27T07:30:00.000Z",
       "tipo": "ENTRADA",
@@ -71,27 +92,6 @@
       "tipo": "MUDANÇA",
       "porto": "Rio de Janeiro",
       "de": "ESPR - MacLaren Ilha da Conceição",
-      "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-09-28T12:00:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
-      "para": "ESPR - MacLaren Ilha da Conceição"
-    },
-    {
-      "data": "2026-08-22T20:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
-    },
-    {
-      "data": "2026-08-22T04:00:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
     }
   ]
