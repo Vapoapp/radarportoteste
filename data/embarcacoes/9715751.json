@@ -1,21 +1,21 @@
 {
   "imo": "9715751",
   "navio": "STARNAV PHOENIX",
-  "gerado_em": "2026-12-28T04:56:40.342Z",
+  "gerado_em": "2026-12-28T13:55:33.666Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2P19 - Terminal Petrobrás SC",
+    "local": "2PAL - Terminal Petrobras AL",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-27T05:00:00.000Z"
+    "ultima_movimentacao": "2026-12-28T11:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 14,
-    "manobras_180d": 78,
-    "manobras_365d": 123,
+    "manobras_30d": 15,
+    "manobras_180d": 79,
+    "manobras_365d": 124,
     "entradas_30d": 2,
     "saidas_30d": 2,
-    "mudancas_30d": 10,
+    "mudancas_30d": 11,
     "entradas_365d": 33,
     "saidas_365d": 32,
     "ultima_entrada": "2026-12-25T21:00:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 32.8
   },
   "historico_recente": [
+    {
+      "data": "2026-12-28T11:30:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2P19 - Terminal Petrobrás SC",
+      "para": "2PAL - Terminal Petrobras AL"
+    },
     {
       "data": "2026-12-27T05:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2P19 - Terminal Petrobrás SC",
       "para": "-"
-    },
-    {
-      "data": "2026-12-09T15:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "2P19 - Terminal Petrobrás SC"
     }
   ]
 }

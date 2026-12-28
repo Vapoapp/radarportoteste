@@ -1,29 +1,36 @@
 {
   "imo": "9629017",
   "navio": "STARLING TIDE (REB)",
-  "gerado_em": "2026-12-28T04:56:40.342Z",
+  "gerado_em": "2026-12-28T13:55:33.666Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-26T22:00:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-28T12:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 9,
-    "manobras_180d": 21,
-    "manobras_365d": 22,
+    "manobras_30d": 10,
+    "manobras_180d": 22,
+    "manobras_365d": 23,
     "entradas_30d": 4,
-    "saidas_30d": 4,
+    "saidas_30d": 5,
     "mudancas_30d": 1,
     "entradas_365d": 11,
-    "saidas_365d": 10,
+    "saidas_365d": 11,
     "ultima_entrada": "2026-12-26T22:00:00.000Z",
-    "ultima_saida": "2026-12-26T13:00:00.000Z",
-    "tempo_medio_estadia_horas": 32,
-    "tempo_medio_fundeio_horas": 32
+    "ultima_saida": "2026-12-28T12:00:00.000Z",
+    "tempo_medio_estadia_horas": 32.7,
+    "tempo_medio_fundeio_horas": 32.7
   },
   "historico_recente": [
+    {
+      "data": "2026-12-28T12:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
     {
       "data": "2026-12-26T22:00:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Niterói",
       "de": "Fundeio - 2F6A - LARGO",
       "para": "-"
-    },
-    {
-      "data": "2026-12-17T21:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Niterói",
-      "de": "ESMC - MacLaren Ponta da Areia",
-      "para": "Fundeio - 2F6A - LARGO"
     }
   ]
 }
