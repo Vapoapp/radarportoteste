@@ -1,29 +1,43 @@
 {
   "imo": "9389576",
   "navio": "SKANDI SALVADOR",
-  "gerado_em": "2026-12-29T13:16:34.548Z",
+  "gerado_em": "2026-12-29T20:50:35.621Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - WPT 63 - 2F6A",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-24T16:00:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-29T16:30:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 8,
-    "manobras_180d": 43,
-    "manobras_365d": 43,
+    "manobras_30d": 10,
+    "manobras_180d": 45,
+    "manobras_365d": 45,
     "entradas_30d": 3,
-    "saidas_30d": 2,
-    "mudancas_30d": 3,
+    "saidas_30d": 3,
+    "mudancas_30d": 4,
     "entradas_365d": 17,
-    "saidas_365d": 16,
+    "saidas_365d": 17,
     "ultima_entrada": "2026-12-15T09:00:00.000Z",
-    "ultima_saida": "2026-12-10T14:00:00.000Z",
-    "tempo_medio_estadia_horas": 26.9,
-    "tempo_medio_fundeio_horas": 15
+    "ultima_saida": "2026-12-29T16:30:00.000Z",
+    "tempo_medio_estadia_horas": 46.7,
+    "tempo_medio_fundeio_horas": 32.6
   },
   "historico_recente": [
+    {
+      "data": "2026-12-29T16:30:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - WPT 81 - 2F08",
+      "para": "-"
+    },
+    {
+      "data": "2026-12-29T13:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
+      "para": "Fundeio - WPT 81 - 2F08"
+    },
     {
       "data": "2026-12-24T16:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -79,20 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2TS2 - Terminal Siderúrgico parte 2 a 6"
-    },
-    {
-      "data": "2026-11-27T17:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-      "para": "-"
-    },
-    {
-      "data": "2026-11-26T16:30:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "2TS2 - Terminal Siderúrgico parte 2 a 6",
-      "para": "Fundeio - WPT 65 - 2F6A"
     }
   ]
 }
