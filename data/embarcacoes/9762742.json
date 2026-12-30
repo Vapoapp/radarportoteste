@@ -1,29 +1,36 @@
 {
   "imo": "9762742",
   "navio": "POSIDONIA LEOPARD (REB)",
-  "gerado_em": "2026-12-30T08:40:37.293Z",
+  "gerado_em": "2026-12-30T16:32:12.820Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F06 - LARGO OESTE",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-28T12:30:00.000Z"
+    "em_fundeio": false,
+    "local": "2PAL - Terminal Petrobras AL",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "ultima_movimentacao": "2026-12-30T08:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 10,
-    "manobras_180d": 87,
-    "manobras_365d": 134,
+    "manobras_30d": 11,
+    "manobras_180d": 88,
+    "manobras_365d": 135,
     "entradas_30d": 3,
     "saidas_30d": 3,
-    "mudancas_30d": 4,
+    "mudancas_30d": 5,
     "entradas_365d": 35,
     "saidas_365d": 34,
     "ultima_entrada": "2026-12-28T12:30:00.000Z",
     "ultima_saida": "2026-12-24T17:00:00.000Z",
     "tempo_medio_estadia_horas": 77.1,
-    "tempo_medio_fundeio_horas": 38.2
+    "tempo_medio_fundeio_horas": 38.3
   },
   "historico_recente": [
+    {
+      "data": "2026-12-30T08:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "2PAL - Terminal Petrobras AL"
+    },
     {
       "data": "2026-12-28T12:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "2P19 - Terminal Petrobrás SC",
       "para": "-"
-    },
-    {
-      "data": "2026-12-02T04:00:00.000Z",
-      "tipo": "MUDANÇA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F06 - LARGO OESTE",
-      "para": "2P19 - Terminal Petrobrás SC"
     }
   ]
 }
