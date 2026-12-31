@@ -1,29 +1,36 @@
 {
   "imo": "9762742",
   "navio": "POSIDONIA LEOPARD (REB)",
-  "gerado_em": "2026-12-31T09:54:55.842Z",
+  "gerado_em": "2026-12-31T17:39:42.510Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F06 - LARGO OESTE",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-31T07:00:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-31T11:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 12,
-    "manobras_180d": 89,
-    "manobras_365d": 136,
+    "manobras_30d": 13,
+    "manobras_180d": 90,
+    "manobras_365d": 137,
     "entradas_30d": 3,
-    "saidas_30d": 3,
+    "saidas_30d": 4,
     "mudancas_30d": 6,
     "entradas_365d": 35,
-    "saidas_365d": 34,
+    "saidas_365d": 35,
     "ultima_entrada": "2026-12-28T12:30:00.000Z",
-    "ultima_saida": "2026-12-24T17:00:00.000Z",
-    "tempo_medio_estadia_horas": 77.1,
-    "tempo_medio_fundeio_horas": 38.3
+    "ultima_saida": "2026-12-31T11:00:00.000Z",
+    "tempo_medio_estadia_horas": 76.9,
+    "tempo_medio_fundeio_horas": 37.6
   },
   "historico_recente": [
+    {
+      "data": "2026-12-31T11:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F06 - LARGO OESTE",
+      "para": "-"
+    },
     {
       "data": "2026-12-31T07:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "Fundeio - 2F06 - LARGO OESTE",
       "para": "-"
-    },
-    {
-      "data": "2026-12-18T12:00:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
-      "para": "Fundeio - 2F06 - LARGO OESTE"
     }
   ]
 }

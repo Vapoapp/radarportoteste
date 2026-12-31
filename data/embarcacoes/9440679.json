@@ -1,21 +1,21 @@
 {
   "imo": "9440679",
   "navio": "PETREL",
-  "gerado_em": "2026-12-31T09:54:55.842Z",
+  "gerado_em": "2026-12-31T17:39:42.510Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "2P15 - Terminal Petrobrás (Armazém 15)",
+    "local": "2PAL - Terminal Petrobras AL",
     "ultimo_tipo_evento": "MUDANÇA",
-    "ultima_movimentacao": "2026-12-30T15:00:00.000Z"
+    "ultima_movimentacao": "2026-12-31T16:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 6,
-    "manobras_180d": 52,
-    "manobras_365d": 72,
+    "manobras_30d": 7,
+    "manobras_180d": 53,
+    "manobras_365d": 73,
     "entradas_30d": 3,
     "saidas_30d": 2,
-    "mudancas_30d": 1,
+    "mudancas_30d": 2,
     "entradas_365d": 21,
     "saidas_365d": 20,
     "ultima_entrada": "2026-12-28T07:30:00.000Z",
@@ -24,6 +24,13 @@
     "tempo_medio_fundeio_horas": 37.6
   },
   "historico_recente": [
+    {
+      "data": "2026-12-31T16:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "2P15 - Terminal Petrobrás (Armazém 15)",
+      "para": "2PAL - Terminal Petrobras AL"
+    },
     {
       "data": "2026-12-30T15:00:00.000Z",
       "tipo": "MUDANÇA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F06 - LARGO OESTE"
-    },
-    {
-      "data": "2026-11-14T21:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2TS1 - Terminal Siderúrgico parte 1",
-      "para": "-"
     }
   ]
 }

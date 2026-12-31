@@ -1,29 +1,36 @@
 {
   "imo": "9545857",
   "navio": "COXON TIDE (REB)",
-  "gerado_em": "2026-12-31T09:54:55.842Z",
+  "gerado_em": "2026-12-31T17:39:42.510Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
-    "em_fundeio": true,
-    "local": "Fundeio - 2F6A - LARGO",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-05T17:30:00.000Z"
+    "em_fundeio": false,
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-31T12:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 1,
-    "manobras_180d": 26,
-    "manobras_365d": 42,
+    "manobras_30d": 2,
+    "manobras_180d": 27,
+    "manobras_365d": 43,
     "entradas_30d": 1,
-    "saidas_30d": 0,
+    "saidas_30d": 1,
     "mudancas_30d": 0,
     "entradas_365d": 15,
-    "saidas_365d": 14,
+    "saidas_365d": 15,
     "ultima_entrada": "2026-12-05T17:30:00.000Z",
-    "ultima_saida": "2026-11-30T11:00:00.000Z",
-    "tempo_medio_estadia_horas": 223.9,
-    "tempo_medio_fundeio_horas": 143.7
+    "ultima_saida": "2026-12-31T12:00:00.000Z",
+    "tempo_medio_estadia_horas": 252.1,
+    "tempo_medio_fundeio_horas": 167.4
   },
   "historico_recente": [
+    {
+      "data": "2026-12-31T12:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
     {
       "data": "2026-12-05T17:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-15T18:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }

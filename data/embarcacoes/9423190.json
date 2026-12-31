@@ -1,29 +1,43 @@
 {
   "imo": "9423190",
   "navio": "DEBORAH KAY",
-  "gerado_em": "2026-12-31T09:54:55.842Z",
+  "gerado_em": "2026-12-31T17:39:42.510Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "TPBL - BRICLOG",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2026-12-30T08:00:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2026-12-31T16:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 1,
-    "manobras_180d": 25,
-    "manobras_365d": 35,
+    "manobras_30d": 3,
+    "manobras_180d": 27,
+    "manobras_365d": 37,
     "entradas_30d": 1,
-    "saidas_30d": 0,
-    "mudancas_30d": 0,
+    "saidas_30d": 1,
+    "mudancas_30d": 1,
     "entradas_365d": 14,
-    "saidas_365d": 13,
+    "saidas_365d": 14,
     "ultima_entrada": "2026-12-30T08:00:00.000Z",
-    "ultima_saida": "2026-11-05T15:00:00.000Z",
-    "tempo_medio_estadia_horas": 57.5,
-    "tempo_medio_fundeio_horas": 50.5
+    "ultima_saida": "2026-12-31T16:00:00.000Z",
+    "tempo_medio_estadia_horas": 55.7,
+    "tempo_medio_fundeio_horas": 45.2
   },
   "historico_recente": [
+    {
+      "data": "2026-12-31T16:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "Fundeio - 2F6A - LARGO",
+      "para": "-"
+    },
+    {
+      "data": "2026-12-31T13:00:00.000Z",
+      "tipo": "MUDANÇA",
+      "porto": "Rio de Janeiro",
+      "de": "TPBL - BRICLOG",
+      "para": "Fundeio - 2F6A - LARGO"
+    },
     {
       "data": "2026-12-30T08:00:00.000Z",
       "tipo": "ENTRADA",
@@ -79,20 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "TPBR - BRASCO",
       "para": "Fundeio - 2F6A - LARGO"
-    },
-    {
-      "data": "2026-10-21T11:00:00.000Z",
-      "tipo": "ENTRADA",
-      "porto": "Rio de Janeiro",
-      "de": "-",
-      "para": "TPBR - BRASCO"
-    },
-    {
-      "data": "2026-10-09T18:30:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "Fundeio - 2F6A - LARGO",
-      "para": "-"
     }
   ]
 }
