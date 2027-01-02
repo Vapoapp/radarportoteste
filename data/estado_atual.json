@@ -1497,6 +1497,20 @@
     "ultimo_hash_evento": "ef4d0589e7c8409f477e52a7a048d663ccda01eec9193a263495f2a197b982fa",
     "atualizado_em": "2026-05-11T14:00:39.319Z"
   },
+  "8913162": {
+    "imo": "8913162",
+    "navio": "AMADEA",
+    "navio_normalizado": "AMADEA",
+    "porto_atual": "Rio de Janeiro",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "2N02 - TERMINAL DE PASSAGEIROS 1",
+    "agente_atual": "ISS MARINE SERVICES LTDA",
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2027-01-01T21:30:00.000Z",
+    "ultimo_hash_evento": "8492fae654b04a721888f53e7b10c3172a144fb7dda27d616625800b101ad298",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
+  },
   "8916229": {
     "imo": "8916229",
     "navio": "FRIO MARATHON",
@@ -4120,14 +4134,14 @@
     "navio": "Costa Serena",
     "navio_normalizado": "COSTA SERENA",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "2N02 - TERMINAL DE PASSAGEIROS 1",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2N02 - TERMINAL DE PASSAGEIROS 1",
+    "destino_atual": "-",
     "agente_atual": "ALL FLAGS AGENCIAMENTO LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2027-01-01T09:00:00.000Z",
-    "ultimo_hash_evento": "aef8927a7b0c7ddc96e8d25918f6ea0f746e98f98f3311857846f80c0775ff78",
-    "atualizado_em": "2027-01-01T11:29:10.946Z"
+    "ultima_movimentacao_em": "2027-01-01T20:30:00.000Z",
+    "ultimo_hash_evento": "bbb5096a8f0491226faaa7467453c8aeeda0b20b90bba9663da75571461c62e1",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9343510": {
     "imo": "9343510",
@@ -5716,14 +5730,14 @@
     "navio": "SKANDI ACHIEVER (REB)",
     "navio_normalizado": "SKANDI ACHIEVER",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "TPIM - MOCANGUE",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "TPIM - MOCANGUE",
+    "destino_atual": "-",
     "agente_atual": "SMART OFFSHORE AGÊNCIA MARÍTIMA DO BRASIL LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2027-01-01T16:30:00.000Z",
-    "ultimo_hash_evento": "4ec2cdaf70164e3ad3b5f688f1a337affb1f52f9039ed1811eb7cf61ea8a7120",
-    "atualizado_em": "2027-01-01T18:58:27.706Z"
+    "ultima_movimentacao_em": "2027-01-01T23:00:00.000Z",
+    "ultimo_hash_evento": "44535a0eb33ebb146eea2c48e742847e80d70002764dfeb6fcd39f748aefffd3",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9416381": {
     "imo": "9416381",
@@ -6794,14 +6808,14 @@
     "navio": "SKUA",
     "navio_normalizado": "SKUA",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "Fundeio - 2F06 - LARGO OESTE",
-    "destino_atual": "-",
-    "agente_atual": "TIDEWATER DO BRASIL S.A.",
-    "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-27T05:00:00.000Z",
-    "ultimo_hash_evento": "ac47b006d456170c0699acbb15be9b807e9f4ef6b1da6289fd638be606bb8b1d",
-    "atualizado_em": "2026-12-27T08:56:31.827Z"
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "Fundeio - 2F06 - LARGO OESTE",
+    "agente_atual": "TIDEWATER NAVEGAÇÃO BRASILEIRA S.A",
+    "em_fundeio": true,
+    "ultima_movimentacao_em": "2027-01-02T00:00:00.000Z",
+    "ultimo_hash_evento": "435ca3e50531e54c4c065d8d59f44a3771ed9d6e649a5dcb70b1a7e81b82046c",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9440708": {
     "imo": "9440708",
@@ -8787,9 +8801,9 @@
     "destino_atual": "-",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-31T21:00:00.000Z",
-    "ultimo_hash_evento": "7415608049dcda4b1ef5c59c4113219f74806d582bc3ec9bd7955772eb765590",
-    "atualizado_em": "2026-12-31T22:50:46.639Z"
+    "ultima_movimentacao_em": "2027-01-01T19:00:00.000Z",
+    "ultimo_hash_evento": "16a153ef07f4bbcc24dafa384c34befe9b207873d7af907ebe3ceadbf7fe764a",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9497139": {
     "imo": "9497139",
@@ -9692,14 +9706,14 @@
     "navio": "SANTOS SUPPORTER",
     "navio_normalizado": "SANTOS SUPPORTER",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "Fundeio - 2F6A - LARGO",
-    "destino_atual": "2PAL - Terminal Petrobras AL",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2PAL - Terminal Petrobras AL",
+    "destino_atual": "-",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2027-01-01T16:00:00.000Z",
-    "ultimo_hash_evento": "110b56fc63f3fc7dd216e4a3cd33024d4845b33aec1d923832bf4ff441ed6252",
-    "atualizado_em": "2027-01-01T18:58:27.706Z"
+    "ultima_movimentacao_em": "2027-01-01T21:00:00.000Z",
+    "ultimo_hash_evento": "f9f223e4798bdaf359f1d469d1bc1dbae1ae8d1ad6ffbfb3ba2483f6e0119125",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9530187": {
     "imo": "9530187",
@@ -11694,14 +11708,14 @@
     "navio": "PEDRO ÁLVARES CABRAL",
     "navio_normalizado": "PEDRO ALVARES CABRAL",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "2C11 - TECON - ICTSI 1",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2C11 - TECON - ICTSI 1",
+    "destino_atual": "-",
     "agente_atual": "LACHMANN AGÊNCIA MARÍTIMA LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2026-12-31T10:00:00.000Z",
-    "ultimo_hash_evento": "91902d30bf4267fd1b8d4e5ed153876fe7e54cddad41896927a3f4df2166f1c5",
-    "atualizado_em": "2026-12-31T17:39:42.510Z"
+    "ultima_movimentacao_em": "2027-01-01T23:00:00.000Z",
+    "ultimo_hash_evento": "55e11e63abcddaf45c3f3f4a38ddb15dacb35a847e001be2e21a50a3ae7c53f2",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9603221": {
     "imo": "9603221",
@@ -13262,14 +13276,14 @@
     "navio": "BRAM BUZIOS",
     "navio_normalizado": "BRAM BUZIOS",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "MUDANÇA",
-    "origem_atual": "2P14 - Terminal Petrobrás (Armazém 14)",
-    "destino_atual": "2P19 - Terminal Petrobrás SC",
+    "ultimo_tipo_evento": "SAÍDA",
+    "origem_atual": "2P19 - Terminal Petrobrás SC",
+    "destino_atual": "-",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2027-01-01T14:00:00.000Z",
-    "ultimo_hash_evento": "1c2c2ec6191adadb75cfc5873b37aab31df2dced4a7459dcdab3f2431d3070ed",
-    "atualizado_em": "2027-01-01T18:58:27.706Z"
+    "ultima_movimentacao_em": "2027-01-01T21:00:00.000Z",
+    "ultimo_hash_evento": "d07fbdb5e6ebbc4c43992429dc6aacf41ce6b52fef9a0ee2306d65dead2c1a2f",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9644330": {
     "imo": "9644330",
@@ -13500,14 +13514,14 @@
     "navio": "AEGIS (REB)",
     "navio_normalizado": "AEGIS",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "SAÍDA",
-    "origem_atual": "TPCM - Estaleiro Camorim",
-    "destino_atual": "-",
+    "ultimo_tipo_evento": "ENTRADA",
+    "origem_atual": "-",
+    "destino_atual": "ESCM - ESTALEIRO CAMORIM",
     "agente_atual": "CAMORIM SERVIÇOS MARÍTIMOS LTDA",
     "em_fundeio": false,
-    "ultima_movimentacao_em": "2027-01-01T11:30:00.000Z",
-    "ultimo_hash_evento": "e649f3cde2007b6ee632c2dd8e9ce967624168b2da258953983800b3b831755d",
-    "atualizado_em": "2027-01-01T18:58:27.706Z"
+    "ultima_movimentacao_em": "2027-01-01T19:00:00.000Z",
+    "ultimo_hash_evento": "4c7db40b995875f124b6eacb3b92c4aebef8684874e1082088ce57b628274412",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9653111": {
     "imo": "9653111",
@@ -15320,14 +15334,14 @@
     "navio": "BRAM HERO",
     "navio_normalizado": "BRAM HERO",
     "porto_atual": "Rio de Janeiro",
-    "ultimo_tipo_evento": "ENTRADA",
-    "origem_atual": "-",
-    "destino_atual": "Fundeio - 2F6A - LARGO",
+    "ultimo_tipo_evento": "MUDANÇA",
+    "origem_atual": "Fundeio - 2F6A - LARGO",
+    "destino_atual": "2P19 - Terminal Petrobrás SC",
     "agente_atual": "BRAM OFFSHORE TRANSPORTES MARÍTIMOS LTDA",
-    "em_fundeio": true,
-    "ultima_movimentacao_em": "2027-01-01T11:00:00.000Z",
-    "ultimo_hash_evento": "3f6c95c26f4b66209a18f689d0e25c04d0146494ede123f66724441485d91f93",
-    "atualizado_em": "2027-01-01T11:29:10.946Z"
+    "em_fundeio": false,
+    "ultima_movimentacao_em": "2027-01-01T23:00:00.000Z",
+    "ultimo_hash_evento": "85264e4f9cbdfeb8e53e7c3822c709bde9df68aba539ce960592b90d8720756e",
+    "atualizado_em": "2027-01-02T00:30:47.529Z"
   },
   "9704087": {
     "imo": "9704087",

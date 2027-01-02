@@ -1,29 +1,36 @@
 {
   "imo": "9413810",
   "navio": "SKANDI ACHIEVER (REB)",
-  "gerado_em": "2027-01-01T18:58:27.706Z",
+  "gerado_em": "2027-01-02T00:30:47.529Z",
   "estado_atual": {
     "porto": "Rio de Janeiro",
     "em_fundeio": false,
-    "local": "TPIM - MOCANGUE",
-    "ultimo_tipo_evento": "ENTRADA",
-    "ultima_movimentacao": "2027-01-01T16:30:00.000Z"
+    "local": "-",
+    "ultimo_tipo_evento": "SAÍDA",
+    "ultima_movimentacao": "2027-01-01T23:00:00.000Z"
   },
   "metricas": {
-    "manobras_30d": 5,
-    "manobras_180d": 19,
-    "manobras_365d": 19,
+    "manobras_30d": 6,
+    "manobras_180d": 20,
+    "manobras_365d": 20,
     "entradas_30d": 3,
-    "saidas_30d": 2,
+    "saidas_30d": 3,
     "mudancas_30d": 0,
     "entradas_365d": 10,
-    "saidas_365d": 9,
+    "saidas_365d": 10,
     "ultima_entrada": "2027-01-01T16:30:00.000Z",
-    "ultima_saida": "2026-12-18T17:00:00.000Z",
-    "tempo_medio_estadia_horas": 36.5,
+    "ultima_saida": "2027-01-01T23:00:00.000Z",
+    "tempo_medio_estadia_horas": 33.2,
     "tempo_medio_fundeio_horas": 16.5
   },
   "historico_recente": [
+    {
+      "data": "2027-01-01T23:00:00.000Z",
+      "tipo": "SAÍDA",
+      "porto": "Rio de Janeiro",
+      "de": "TPIM - MOCANGUE",
+      "para": "-"
+    },
     {
       "data": "2027-01-01T16:30:00.000Z",
       "tipo": "ENTRADA",
@@ -86,13 +93,6 @@
       "porto": "Rio de Janeiro",
       "de": "-",
       "para": "2N05 - Armazém 6"
-    },
-    {
-      "data": "2026-10-23T16:00:00.000Z",
-      "tipo": "SAÍDA",
-      "porto": "Rio de Janeiro",
-      "de": "2N07 - Pátio 8/9",
-      "para": "-"
     }
   ]
 }
